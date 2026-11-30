@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:magnus919/agent-skills:llamaindex-skill-md
+kind: skill
+name: magnus919/agent-skills / llamaindex/SKILL.md
+released_at:
+  value: '2026-11-30'
+  precision: day
+added_at: '2026-11-30'
+last_verified_at: '2026-11-30'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/magnus919/agent-skills/blob/13a9d2cf7fa17099b6cd2c620eb777d840d38734/llamaindex/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/magnus919/agent-skills/blob/13a9d2cf7fa17099b6cd2c620eb777d840d38734/llamaindex/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-11-30'
+  source_id: magnus919/agent-skills:llamaindex/SKILL.md
+  source_metadata:
+    repository: magnus919/agent-skills
+    manifest_path: llamaindex/SKILL.md
+    ecosystem: agent-skills
+    query: '"document parsing" filename:SKILL.md'
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: magnus919/agent-skills
+manifest_path: llamaindex/SKILL.md
+capabilities: {}
