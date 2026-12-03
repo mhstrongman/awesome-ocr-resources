@@ -361,6 +361,10 @@ Majid Adibian, Hossein Saberi, Hossein Zeinali
 Peng Cai, Zhaofan Zou, Shifa Liu, Yikun Wang, Jiawei Tang, Kaicheng Yang, Meng Tong, Zhongjiang He, Hao Sun
 \[table-recognition\]\[formula-recognition\]\[document-layout-analysis\]\[document-parsing\]\[text-recognition\]
 
+**NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition**
+Xiubo Liang, Jinxing Han, Hongyi Duan, Qizhen Jiang, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang
+\[handwriting-recognition\]\[text-recognition\]
+
 **OCR in the Foundation Model Era: From Specialist Models to Unified Models**
 Zhiheng Li, Zongyang Ma, Jiaxian Chen, Cheng Cui, Yi Liu, Ziqi Zhang, Chunfeng Yuan, Bing Li, Xiang Bai, Weiming Hu
 \[text-detection\]\[text-recognition\]
@@ -401,6 +405,10 @@ Isam Abdullah Balghari, Muhammad Sabieh Anwar
 GuangJian Team, Kaili Huang, Yongshuo Zhang, Bingtao Fu, Changjiang Jiang, Chenfan Qu, Chenfeng Zhang, Fangming Cui, Gaoyang Zhang, Jiangwei Xie, Jianshu Li, Jing Huang, Jingwen Bai, Mingqi Fang, Tao Fang, Weihong Zhang, Wenbo Du, Xiongfei Bai, Xuekang Zhu, Yinan Xia, Zhenming Wang, Jian Liu, Jingjing Liu, Xiang Qi, Weiqiang Wang
 \[text-recognition\]
 
+**PRISM: Pan-Script Table Structure Recognition by Invariant Spatial Modeling**
+Jahanvi Rajput, Dhruv Kudale, Nitin Singh Patel, Saikiran Kasturi, Ganesh Ramakrishnan
+\[table-recognition\]
+
 **RankShift: Evaluating Ranking Instability Across Benchmark Dimensions in Document Parsing**
 Halimat Afolabi, Daeyoung Lee
 \[document-parsing\]\[text-recognition\]
@@ -424,6 +432,10 @@ Akshata A Bhat, Sharath Naganna, Saiful Haq, Prashant Khatri, Krishna Chaitanya 
 **SEAF: Selective Semantic Enrichment and Visual Evidence Fusion for Multimodal Sarcasm Detection**
 Faxian Wan, Xiaocui Yang, Yifan Cao, Shi Feng, Daling Wang, Yifei Zhang
 \[text-recognition\]
+
+**Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval**
+Huang Hui, Zhu Haotian, Velcin Julien
+\[document-vqa\]
 
 **Sketch2Sim: an end-to-end modular framework for hand-drawn circuit analysis**
 Mohammad Kawsar, Al Amin Islam Ridoy, Md Rakib Hossain, Farzana Akter, AKM Bahalul Haque, Rejwan Bin Sulaiman, Mohammed Amin Almaiah
@@ -472,6 +484,10 @@ Junru Zhu, Yixin Yang, Xiaoqing Ding, Ruoyu Qi
 **TongGuOCR: A Layout-Aware and Token-Augmented OCR MLLM for Chinese Historical Documents**
 Zhongheng Zhou, Yi Sun, Huiguo He, Yuyi Zhang, Peirong Zhang, Yulin Fang, Dezhi Peng, Minghui Liao, Lianwen Jin
 \[text-recognition\]
+
+**Toryx Stratum: Evidence Selection for Local Multi-Document QA**
+Luis M. Sánchez, Kosrow Dehnad, Marcelo Siero
+\[document-vqa\]
 
 **UniLipi: A Unified Multi-Script OCR for Historical Indic Manuscripts**
 Tathagata Ghosh, Sai Madhusudan Gunda, Simran Singh Sandral, Ravi Kiran Sarvadevabhatla
@@ -523,6 +539,10 @@ Paraskevi Platanou, John Pavlopoulos
 
 **When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents**
 Marina Gardella, Camilo Mari{ñ}o, Diego Belzarena, Ignacio Ram{í}rez, Gregory Randall, Jean-Michel Morel
+\[text-recognition\]
+
+**When Parsing Success Is a Failure: Evidence Attribution and Targeted Ablations in Scholarly PDFs**
+Dmitrijs Kravcenko, Elina Dermaka
 \[text-recognition\]
 
 **When VLMs Trust Context: Evaluating Scene Text Recognition under Misleading Context**
