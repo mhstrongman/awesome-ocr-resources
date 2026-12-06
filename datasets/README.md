@@ -4,6 +4,445 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [linzialessandro/math-ocr-data](https://huggingface.co/datasets/linzialessandro/math-ocr-data) | 2026-12-05 | formula-recognition, handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		math-ocr-data
+	
+
+Images of mathematical formulas paired with LaTeX, prepared for fine-tuning a
+small vision-language model to transcribe handwritten and printed math. This
+is the training and evaluation set of
+linzialessandro/ml-learning.
+The files are exactly what that repo's scripts/prepare_data.py produces.
+The dataset viewer below is a 6-example preview (the same samples as the
+GitHub README hero image). The full 105,078 examples are in the .tar
+files at the repo root.
+Overall… See the full description on the dataset page: https://huggingface.co/datasets/linzialessandro/math-ocr-data. |
+| [tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark](https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark) | 2026-12-04 | table-recognition, handwriting-recognition, text-recognition | candidate | 
+
+
+	
+		
+	
+	
+		📄 UK document OCR & layout benchmark
+	
+
+     
+
+50,000 documents with human-verified ground truth for evaluating document AI on UK documents, including hard cases such as handwriting, poor scans, complex tables and mixed languages.
+
+
+	
+		
+	
+	
+		📊 At a glance
+	
+
+
+	
+		
+Metric
+Value
+
+
+		
+Documents
+50,000
+
+
+Pages
+~250k
+
+
+Size
+~85 GB
+
+
+Tokens
+~1.1B
+
+
+Languages
+15
+
+
+Use
+Eval only
+
+
+	
+
+
+	
+		
+	
+	
+		📦 What's inside
+	
+
+
+OCR transcriptions, layout boxes, section labels, table structures… See the full description on the dataset page: https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark. |
+| [Rakksa12/Ocr_Dataset](https://huggingface.co/datasets/Rakksa12/Ocr_Dataset) | 2026-12-04 | text-recognition | candidate | 
+	
+		
+	
+	
+		StudyDoc AI — Deduplicated Khmer & English OCR Dataset
+	
+
+A unified, strictly deduplicated single-line OCR dataset (73,443 unique lines) built for training and evaluating Khmer, English, French, and mixed-script text-line recognition models (such as KhmerCRNN).
+
+	
+		
+	
+	
+		Splits (Zero Overlap / Zero Leakage)
+	
+
+
+	
+		
+Split
+Unique Lines
+
+
+		
+train
+61,866
+
+
+validation
+4,819
+
+
+test
+6,758
+
+
+Total
+73,443
+
+
+	
+
+
+	
+		
+	
+	
+		Credits, Original Authors & Licenses
+	
+
+This dataset combines… See the full description on the dataset page: https://huggingface.co/datasets/Rakksa12/Ocr_Dataset. |
+| [Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data](https://huggingface.co/datasets/Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data) | 2026-12-04 | text-recognition | candidate | 
+	
+		
+	
+	
+		Description
+	
+
+본 데이터셋은 중국어 교과서, 전자책, 교학 참고서, 학술지 및 제품 설명서 원문을 포함한 총 1,586,458페이지 규모의 대규모 문서 OCR 및 구조화 파싱 데이터셋입니다. 기본 파싱, 정밀 파싱, 고정밀 파싱 및 제품 설명서 원문으로 구성되어 있어 프로젝트의 요구 수준에 따라 다양한 문서 처리 학습에 활용할 수 있습니다.
+데이터는 기본 파싱 1,466,168페이지, 정밀 파싱 15,289페이지, 고정밀 파싱 5,001페이지, 제품 설명서 원문 100,000페이지로 구성됩니다. 각 페이지에는 원본 PDF, 문서 이미지(PNG), OCR 어노테이션(JSON), 구조화 파싱 결과(Markdown)가 함께 제공됩니다.
+OCR 어노테이션은 줄 단위의 경계 박스와 텍스트 전사 정보를 포함하며, Markdown 형식의 구조화 결과에는 제목, 본문, 이미지 링크뿐 아니라 표와 수식 정보도 포함됩니다. 수식은 LaTeX 또는 이미지 링크… See the full description on the dataset page: https://huggingface.co/datasets/Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data. |
+| [danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples](https://huggingface.co/datasets/danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples) | 2026-12-04 | text-recognition | candidate | 
+	
+		
+	
+	
+		Hội Thi Kỹ Thuật AI 2026 — 6 Golden Samples (VLM/OCR)
+	
+
+Bộ dữ liệu mẫu chính thức (3 ảnh × 2 phần thi = 6 mẫu) minh họa đầy đủ định dạng đầu vào/đầu ra và bộ quy tắc Hybrid Rulebook của cuộc thi VLM/OCR 2026.
+
+Phần 1 (part1_schema_guided, 40%): Trích xuất theo schema_json động, trả về null nếu trường không có hoặc ô trống.
+Phần 2 (part2_schema_induction, 60%): Tự dựng JSON Schema theo đúng hàm normalize_key(text) (viết thường, đ/Đ -> d, bỏ dấu tiếng Việt, ký tự đặc biệt/khoảng… See the full description on the dataset page: https://huggingface.co/datasets/danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples. |
+| [Svngoku/Soma-1X-lite-Open-Africans-Books-OCR](https://huggingface.co/datasets/Svngoku/Soma-1X-lite-Open-Africans-Books-OCR) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		Soma-1X-lite Open Africans Books OCR
+	
+
+Page-level OCR and layout extraction from the private open-africans-books
+bucket, generated with AminiTech/Soma-1X-lite at revision 81caf45e77955860b9d83b24a01c04c88051566b through vLLM on Modal.
+This snapshot contains 7,815 page records from
+33 documents. Pages classified as empty are excluded.
+Remaining status counts:
+
+success: 7768
+truncated: 47
+
+
+	
+		
+	
+	
+		What this dataset contains
+	
+
+Each row is one rendered PDF page. The dataset… See the full description on the dataset page: https://huggingface.co/datasets/Svngoku/Soma-1X-lite-Open-Africans-Books-OCR. |
+| [Reza2kn/persian-ocr-193-submissions](https://huggingface.co/datasets/Reza2kn/persian-ocr-193-submissions) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		Persian OCR 193 · submissions
+	
+
+Every result on the Persian OCR 193 leaderboard that was graded by the Space: results/<name>.json holds the scores (overall and by category) and the submitter's notes, and predictions/<name>.jsonl holds the predictions that were graded, so anyone can re-score them with score.py from Reza2kn/persian-ocr-193.
+ |
+| [Reza2kn/persian-ocr-193](https://huggingface.co/datasets/Reza2kn/persian-ocr-193) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		Persian OCR 193 · آزمون ۱۹۳
+	
+
+193 real-world Persian document crops with human-corrected transcriptions, for testing how well an OCR system
+reads real documents: list items, paragraphs, section headings, page headers and footers, titles, equations,
+captions, two tables and a figure. The crops come from 10 human-reviewed pages, so they cover several layouts,
+fonts and scan qualities rather than a single synthetic style.
+It works like an exam. Run your model on the 193 images… See the full description on the dataset page: https://huggingface.co/datasets/Reza2kn/persian-ocr-193. |
+| [HoangHa/random-ocr-clean](https://huggingface.co/datasets/HoangHa/random-ocr-clean) | 2026-12-03 | text-recognition | candidate | — |
+| [grantwilliams-ai/ocria-nano-1-table-fix](https://huggingface.co/datasets/grantwilliams-ai/ocria-nano-1-table-fix) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCRia-nano-1 short table entries, before and after LiteParse 2.21.5
+	
+
+Table pages drawn by a script, their answer keys, and what LiteParse returned for every page with LlamaIndex's
+OCRia-nano-1 reader, before and after the maintainer's fix in LiteParse 2.21.5 (December 2026).
+Made by Graphometer (graphometer.ai), an independent home lab with no affiliation with LlamaIndex.
+Article: https://graphometer.ai/ocria-nano-1-table-fix/
+
+	
+		
+	
+	
+		What happened
+	
+
+With OCRia-nano-1… See the full description on the dataset page: https://huggingface.co/datasets/grantwilliams-ai/ocria-nano-1-table-fix. |
+| [emgena/ocr_document_pii_redaction_masking_guard_teaser](https://huggingface.co/datasets/emgena/ocr_document_pii_redaction_masking_guard_teaser) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCR Document Pipeline PII Bounding-Box Masking Guard MCP (Open-Core Community Teaser)
+	
+
+
+Dual-Licensing Notice: This free Hugging Face teaser (server_free.py, max 5 scans, & 50-sample train.parquet) is licensed under CC-BY-NC-4.0 (non-commercial research & local evaluation only).
+Commercial use, CI/CD SARIF integration (--scan --sarif --fail-on-critical), and the full 500-sample AST-mutated corpus + 30-incident knowledge_base.json require a commercial license.
+
+👉 Upgrade to Pro… See the full description on the dataset page: https://huggingface.co/datasets/emgena/ocr_document_pii_redaction_masking_guard_teaser. |
+| [Y7-Labs/hakili-catmus-ocr-samples](https://huggingface.co/datasets/Y7-Labs/hakili-catmus-ocr-samples) | 2026-12-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		CATMuS archival OCR samples
+	
+
+Published as part of Hakili’s RS-001 evaluation.
+Five unchanged archival line crops and transcriptions selected from the upstream test splits. This subset validates a research workflow. It does not represent page-level or Burkinabè performance.
+Credit CATMuS and the original archives and transcription projects recorded in each metadata row. Consult the CATMuS Medieval and CATMuS Modern cards for contributor attribution and citations. Each row records… See the full description on the dataset page: https://huggingface.co/datasets/Y7-Labs/hakili-catmus-ocr-samples. |
+| [ProtonPrat/ocr-eval-sets](https://huggingface.co/datasets/ProtonPrat/ocr-eval-sets) | 2026-12-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCR evaluation sets
+	
+
+Copies of public OCR test sets (scene text and documents), one uncompressed tar per set, so that an evaluation can be
+repeated on exactly the same files. The files are unchanged copies of the stated sources. Where a source also has
+training data, only the evaluation split is here. Each tar adds one file, <Set>/SOURCE.json, with the origin,
+revision, licence statement and file counts.
+
+	
+		
+	
+	
+		Access and licence
+	
+
+
+Access is given only for non-commercial… See the full description on the dataset page: https://huggingface.co/datasets/ProtonPrat/ocr-eval-sets. |
+| [mormleapsovann/kscript-khmer-ocr](https://huggingface.co/datasets/mormleapsovann/kscript-khmer-ocr) | 2026-12-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		Khmer Character OCR Dataset
+	
+
+Published dataset: mormleapsovann/kscript-khmer-ocr
+This dataset contains 12,800 labeled 64×64 PNG images for character-level Khmer OCR. It covers 32 Khmer characters with 400 images per character. Each example pairs one image with its UTF-8 text label.
+
+	
+		
+	
+	
+		Dataset structure
+	
+
+The source annotations in this project are in datasets/labels.csv with columns:
+
+	
+		
+Column
+Type
+Description
+
+
+		
+filename
+string
+Image filename under datasets/images/… See the full description on the dataset page: https://huggingface.co/datasets/mormleapsovann/kscript-khmer-ocr. |
+| [HoangHa/random-ocr](https://huggingface.co/datasets/HoangHa/random-ocr) | 2026-12-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		random-ocr
+	
+
+Showcase output of the meddies-ocr synthetic document pipeline: pixel-exact
+target_html labels (SyncTeX-derived bboxes) over diverse document genres,
+languages, and degradation styles. See LINK.md for the full source catalog.
+
+	
+		
+	
+	
+		Layout
+	
+
+data/ holds one folder per sample (sample_NNN_<kind>/):
+
+page<N>.png — rendered page (may carry doc_augmentation degradations:
+skew, folds, glare, stains, stamps, … — see augmentations in the manifest)
+target.html /… See the full description on the dataset page: https://huggingface.co/datasets/HoangHa/random-ocr. |
+| [freddyfanfan/ocr_test](https://huggingface.co/datasets/freddyfanfan/ocr_test) | 2026-12-02 | text-recognition | candidate | — |
+| [Asmadiya100/surya-ocr-2-docvqa-rlhf](https://huggingface.co/datasets/Asmadiya100/surya-ocr-2-docvqa-rlhf) | 2026-12-02 | document-vqa, text-recognition | candidate | — |
+| [yagmurtuncer/turkish-scene-text-ocr](https://huggingface.co/datasets/yagmurtuncer/turkish-scene-text-ocr) | 2026-12-01 | text-recognition | candidate | — |
+| [tuan234681/printed-handwritten-ocr](https://huggingface.co/datasets/tuan234681/printed-handwritten-ocr) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__Xiaomi_OCR_0__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__Xiaomi_OCR_0__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__Unlimited_OCR__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__Unlimited_OCR__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__jina_ocr_v1__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__jina_ocr_v1__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__FireRed_OCR__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__FireRed_OCR__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__DeepSeek_OCR_2__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__DeepSeek_OCR_2__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [MarcoPerson/bnl-historical-newspaper-ocr](https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr) | 2026-12-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		BnL Historical Newspaper OCR Datasets (Lines & Paragraphs)
+	
+
+Open OCR ground-truth datasets derived from the digitized historical newspapers of the Bibliothèque nationale du
+Luxembourg (BnL), in Antiqua and Fraktur type, at line and paragraph level. They support the
+experiments of the ICDAR 2026 paper A Benchmark of State-Space Models vs. Transformers and BiLSTM-Based Models for
+Historical Newspaper OCR.
+This is a copy of the Zenodo record, which is the reference:… See the full description on the dataset page: https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr. |
+| [LinerAI/Academic-OCR](https://huggingface.co/datasets/LinerAI/Academic-OCR) | 2026-12-01 | formula-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Academic-OCR
+	
+
+Academic-OCR is a sample of 1,000 open-license academic papers parsed into layout blocks and Markdown with PaddleOCR-VL.
+
+
+	
+		
+	
+	
+		Quick Start
+	
+
+from datasets import load_dataset
+
+ds = load_dataset("LinerAI/Academic-OCR", split="train")
+paper = ds[0]
+
+print(paper["title"], paper["license"], paper["doi"])
+print(paper["markdown"][:1000])
+
+# Tables (HTML) and display formulas (LaTeX) of the paper
+tables = [b["text"] for b in paper["layout_blocks"] if b["label"] ==… See the full description on the dataset page: https://huggingface.co/datasets/LinerAI/Academic-OCR. |
+| [JustANormalTinkerer/hayai-ocr-reports](https://huggingface.co/datasets/JustANormalTinkerer/hayai-ocr-reports) | 2026-12-01 | text-recognition | candidate | — |
+| [gong0907/captcha-ocr-finetune-data](https://huggingface.co/datasets/gong0907/captcha-ocr-finetune-data) | 2026-12-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		CAPTCHA OCR fine-tuning data
+	
+
+This dataset repository contains the image and label files used for CAPTCHA OCR fine-tuning experiments.
+
+	
+		
+	
+	
+		Contents
+	
+
+The files are organized under data/. Image files are paired with text label files according to the source experiment layout. A font file used by the synthetic-data pipeline is included where applicable.
+One reviewed-data manifest used in the reported experiments contained 247 training samples, 22 validation samples, and 59… See the full description on the dataset page: https://huggingface.co/datasets/gong0907/captcha-ocr-finetune-data. |
+| [foliokestrel/kb-impact-dutch-newspaper-ocr-lines](https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-newspaper-ocr-lines) | 2026-12-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		Read a line from a historical Dutch newspaper
+	
+
+Train or evaluate a printed-line recognizer on 3,137 grayscale newspaper crops from the KB's IMPACT ground truth. Each crop has a manually corrected source transcription, a separate searchable transcription and a polygon locating the print on the original page. The source spans the seventeenth through nineteenth centuries. Headings, advertisements, signatures, dates and short notices occur frequently. The sample also includes text in… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-newspaper-ocr-lines. |
+| [foliokestrel/kb-impact-dutch-book-ocr](https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-book-ocr) | 2026-12-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		Read lines and paragraphs from early Dutch books
+	
+
+This dataset pairs grayscale book scans with transcriptions from the KB's IMPACT collection. Use training_lines to train a printed-line reader. Use evaluation_regions to measure single-line and paragraph recognition on different catalogue titles. The paragraph images include everything inside the original source polygon, including passages where a line detector can miss or merge lines.
+from datasets import load_dataset
+
+repo =… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-book-ocr. |
+| [Asmadiya100/surya-ocr-2-docvqa-sft](https://huggingface.co/datasets/Asmadiya100/surya-ocr-2-docvqa-sft) | 2026-12-01 | document-vqa, text-recognition | candidate | — |
+| [foliokestrel/swedish-newspaper-page-ocr](https://huggingface.co/datasets/foliokestrel/swedish-newspaper-page-ocr) | 2026-11-30 | text-recognition | candidate | 
+	
+		
+	
+	
+		Searchable Swedish newspaper pages, 1871–1906
+	
+
+Search 56,695 machine-detected lines on 64 original scans from 26 Swedish newspaper titles. Every line has its native page coordinates and two machine readings. The original JPEGs are included individually, so a search result can take you straight to the printed text. A separate set of 780 source-transcribed regions measures how much each reader recovered when it saw the complete page. Source collection
+
+	
+		
+	
+	
+		Cite a newspaper… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/swedish-newspaper-page-ocr. |
+| [DatarrX/MyDoc-OCR](https://huggingface.co/datasets/DatarrX/MyDoc-OCR) | 2026-11-30 | text-recognition | candidate | — |
 | [P-mod-open v0](https://huggingface.co/datasets/HeOCR/p-mod-open-v0) | 2026-11-24 | text-recognition | candidate | Benchmark for modern unpointed Hebrew OCR with 31 pages and 65 images. [Zenodo DOI](https://doi.org/10.5281/zenodo.24505278) · [Leaderboard](https://huggingface.co/spaces/HeOCR/hebrew-ocr-leaderboard) · [heocr-bench](https://github.com/HeOCR/heocr-bench). |
 | [vinhpx/mixed-ocr](https://huggingface.co/datasets/vinhpx/mixed-ocr) | 2026-11-23 | text-recognition | candidate | — |
 | [siba4442/odia-ocr-benchmark-50](https://huggingface.co/datasets/siba4442/odia-ocr-benchmark-50) | 2026-11-23 | text-recognition | candidate | 

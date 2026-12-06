@@ -4,6 +4,10 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [magnus919/agent-skills / llamaindex/SKILL.md](https://github.com/magnus919/agent-skills/blob/987cb938b3872d93393bf16eee5d7400f932e3de/llamaindex/SKILL.md) | 2026-12-06 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [langbot-app/LangBot / src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md](https://github.com/langbot-app/LangBot/blob/a9d1f66eceb3744e0e0229428b204a6f5be6db8f/src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md) | 2026-12-06 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [databricks/databricks-agent-skills / skills/databricks-pipelines/SKILL.md](https://github.com/databricks/databricks-agent-skills/blob/817dda892c9370475b30545375668fff3be1cf4a/skills/databricks-pipelines/SKILL.md) | 2026-12-06 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [databricks/databricks-agent-skills / skills/databricks-jobs/SKILL.md](https://github.com/databricks/databricks-agent-skills/blob/817dda892c9370475b30545375668fff3be1cf4a/skills/databricks-jobs/SKILL.md) | 2026-12-06 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [zc310/ofd / SKILL.md](https://github.com/zc310/ofd/blob/8584495ab09208882999dff0e8567db273e9658d/SKILL.md) | 2026-11-18 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [LeoYeAI/agent-master-skills / skills/openocr-skill/SKILL.md](https://github.com/LeoYeAI/agent-master-skills/blob/7de36622d808ebc0c472a6562e93c298a8ea368f/skills/openocr-skill/SKILL.md) | 2026-11-18 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [LeoYeAI/agent-master-skills / skills/mineru-document-extractor/SKILL.md](https://github.com/LeoYeAI/agent-master-skills/blob/7de36622d808ebc0c472a6562e93c298a8ea368f/skills/mineru-document-extractor/SKILL.md) | 2026-11-18 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
