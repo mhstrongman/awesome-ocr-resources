@@ -89,6 +89,10 @@ Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
 
+**D$^2$RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis**
+Jiyu Zhuang, Yongkun Du, Cheng Cui, Tingquan Gao, Changda Zhou, Xueqing Wang, Ting Sun, Yi Liu, Pinxuan Chen, Zhixian Li, Zhineng Chen
+\[formula-recognition\]\[document-layout-analysis\]
+
 **Dataset Distillation for Handwritten Text Recognition: An Empirical Study**
 Félix Fuentes-Hurtado, Aric Ayllón, Juan C. Alfaro
 \[handwriting-recognition\]\[text-recognition\]
@@ -361,6 +365,14 @@ Majid Adibian, Hossein Saberi, Hossein Zeinali
 Peng Cai, Zhaofan Zou, Shifa Liu, Yikun Wang, Jiawei Tang, Kaicheng Yang, Meng Tong, Zhongjiang He, Hao Sun
 \[table-recognition\]\[formula-recognition\]\[document-layout-analysis\]\[document-parsing\]\[text-recognition\]
 
+**NavOCR: A Dataset Generator for Navigation-Relevant Text Detection in Mobile Robots**
+Chaehyeuk Lee, Sehyeon Yoon, Sooyong Shin, Youngsun Je, Jinmyoung Lee, Seula Lee, Tu Vo, Sheir A. Zaheer, Chan Y. Park
+\[text-detection\]\[text-recognition\]
+
+**NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition**
+Xiubo Liang, Jinxing Han, Hongyi Duan, Qizhen Jiang, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang
+\[handwriting-recognition\]\[text-recognition\]
+
 **OCR in the Foundation Model Era: From Specialist Models to Unified Models**
 Zhiheng Li, Zongyang Ma, Jiaxian Chen, Cheng Cui, Yi Liu, Ziqi Zhang, Chunfeng Yuan, Bing Li, Xiang Bai, Weiming Hu
 \[text-detection\]\[text-recognition\]
@@ -385,6 +397,10 @@ Faias Satter, Sk. Md. Masudul Ahsan
 Yong Zu, Ninghua Yang, Zezhong Tan, Xinhong Ma, Ziqiang Dong, Yang Yang
 \[document-parsing\]
 
+**PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing**
+Cheng Cui, Zhichao Liu, Yubo Zhang, Mengjie Wang, Jiyu Zhuang, Yizhan Huang, Changda Zhou, Yannian Fu, Qunyi Xie, Xiaolong Ma, Hongbin Zhang, Yi Yang, Lei Jia
+\[formula-recognition\]\[document-parsing\]\[text-detection\]\[text-recognition\]
+
 **PaDoc: Layout-Grounded Parallel Decoding for Document Parsing**
 Hao Yu, Jiabo Zhan, Kang Liu, Linnan Zhao, Dongxu Yue, Rui Chen, Jinglin Wang, Chong Sun, Chen Li, Jing Lyu, Chun Yuan
 \[formula-recognition\]\[document-parsing\]
@@ -392,6 +408,10 @@ Hao Yu, Jiabo Zhan, Kang Liu, Linnan Zhao, Dongxu Yue, Rui Chen, Jinglin Wang, C
 **ParseBench-2: Severity-Aware Evaluation of Document Parsing**
 Pierre-Loïc Doulcet, Boyang Zhang, Sebastián G. Acosta, Sacha Bron, Daniel B. Ospina, Antonio Jimeno Yepes, Nutchapol Dendumrongsup, Simon Suo
 \[document-parsing\]
+
+**Performance Analysis of Tesseract and EasyOCR for Bangla Optical Character Recognition on the Novel Bangla CrossHair Dataset**
+Abdulla Nasir Chowdhury, Aftar Ahmed Sami, Shah Masud Parvej Mamun, Shakib Absar, Fuad Rahman, Md. Saidur Rahman Kohinoor
+\[handwriting-recognition\]\[text-detection\]\[text-recognition\]
 
 **PhysTrackX: Open-Source Software for Kinematics Tracking for the Physics Laboratory**
 Isam Abdullah Balghari, Muhammad Sabieh Anwar
@@ -424,6 +444,10 @@ Akshata A Bhat, Sharath Naganna, Saiful Haq, Prashant Khatri, Krishna Chaitanya 
 **SEAF: Selective Semantic Enrichment and Visual Evidence Fusion for Multimodal Sarcasm Detection**
 Faxian Wan, Xiaocui Yang, Yifan Cao, Shi Feng, Daling Wang, Yifei Zhang
 \[text-recognition\]
+
+**Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval**
+Hui Huang, Haotian Zhu, Velcin Julien
+\[document-vqa\]
 
 **Sketch2Sim: an end-to-end modular framework for hand-drawn circuit analysis**
 Mohammad Kawsar, Al Amin Islam Ridoy, Md Rakib Hossain, Farzana Akter, AKM Bahalul Haque, Rejwan Bin Sulaiman, Mohammed Amin Almaiah
@@ -523,6 +547,10 @@ Paraskevi Platanou, John Pavlopoulos
 
 **When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents**
 Marina Gardella, Camilo Mari{ñ}o, Diego Belzarena, Ignacio Ram{í}rez, Gregory Randall, Jean-Michel Morel
+\[text-recognition\]
+
+**When Parsing Success Is a Failure: Evidence Attribution and Targeted Ablations in Scholarly PDFs**
+Dmitrijs Kravcenko, Elina Dermaka
 \[text-recognition\]
 
 **When VLMs Trust Context: Evaluating Scene Text Recognition under Misleading Context**
