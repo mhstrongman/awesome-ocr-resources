@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:erencanucarr/screepy
+kind: code
+name: erencanucarr/screepy
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-07'
+last_verified_at: '2026-12-07'
+summary: 'Screenshots, recordings, OCR and QR for Wayland: Hyprland, Sway and other layer-shell compositors'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/erencanucarr/screepy
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/erencanucarr/screepy
+  discovered_via: github
+  discovered_at: '2026-12-07'
+  source_id: R_kgDOWHISew
+  source_metadata:
+    repository: erencanucarr/screepy
+    stars: 22
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: erencanucarr/screepy
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active
