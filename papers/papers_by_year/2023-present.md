@@ -61,6 +61,10 @@ Sadab Shiper, Tawsif Tashwar Dipto, Mir Md Inzamam, Eshat Tanzeem
 Ruoran Xu, Yilun Zhao, Ziyu Chen, Xiaoqiang kang, Arman Cohan
 \[document-vqa\]
 
+**Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis**
+Mehmet Tutar, Serdar Ciftci
+\[handwriting-recognition\]\[text-recognition\]
+
 **Building and Auditing Chemical Datasets with LLMs: A General LLM-as-a-Judge Framework Applied to Homogeneous Catalytic PET Depolymerisation**
 Muhammad bin Javaid, Karim K. Ben Hicham, Enkhnyam Battulga, Alexander Mitsos, Martin Grohe
 \[document-parsing\]
@@ -77,6 +81,10 @@ Genpei Zhang
 Rihui Jin, Jun Wang, chengyuan zhu, Liang Mingyu, Yue Gao, Li Yunxuan, Kuicai Dong, Guilin Qi, Lin Ren, Yongrui Chen, Xinbang Dai, Jiaqi Li, Tongtong Wu, Gholamreza Haffari
 \[formula-recognition\]\[document-parsing\]
 
+**CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models**
+Jiaxin Duan, Shuai Zhao, Dian Jiao, Jiabing Leng
+\[document-parsing\]\[text-recognition\]
+
 **Color Independent Word Segmentation From Transcribed Bangla Passages**
 Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
 \[handwriting-recognition\]\[text-recognition\]
@@ -88,6 +96,10 @@ Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 **Cross-Domain Few-Shot Writer Adaptation for Real-World Handwritten Mathematical Expression Recognition**
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
+
+**D$^2$RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis**
+Jiyu Zhuang, Yongkun Du, Cheng Cui, Tingquan Gao, Changda Zhou, Xueqing Wang, Ting Sun, Yi Liu, Pinxuan Chen, Zhixian Li, Zhineng Chen
+\[formula-recognition\]\[document-layout-analysis\]
 
 **Dataset Distillation for Handwritten Text Recognition: An Empirical Study**
 Félix Fuentes-Hurtado, Aric Ayllón, Juan C. Alfaro
@@ -245,6 +257,10 @@ Islam Mesabah, Ali Elhosary, Priyabanta Sandulu, Darko Obradovic, Sebastian J. V
 Robin Hollifeldt, Tianru Zhang, Jessica Ström, Ekta Vats
 \[handwriting-recognition\]\[text-recognition\]
 
+**GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing**
+Pius Horn, Janis Keuper
+\[formula-recognition\]\[document-parsing\]\[text-recognition\]
+
 **Handwritten Text Recognition Lives in the High-Pixel Variance Subspace**
 Carlos Garrido-Munoz, Jorge Calvo-Zaragoza
 \[handwriting-recognition\]\[text-recognition\]
@@ -361,6 +377,10 @@ Majid Adibian, Hossein Saberi, Hossein Zeinali
 Peng Cai, Zhaofan Zou, Shifa Liu, Yikun Wang, Jiawei Tang, Kaicheng Yang, Meng Tong, Zhongjiang He, Hao Sun
 \[table-recognition\]\[formula-recognition\]\[document-layout-analysis\]\[document-parsing\]\[text-recognition\]
 
+**NavOCR: A Dataset Generator for Navigation-Relevant Text Detection in Mobile Robots**
+Chaehyeuk Lee, Sehyeon Yoon, Sooyong Shin, Youngsun Je, Jinmyoung Lee, Seula Lee, Tu Vo, Sheir A. Zaheer, Chan Y. Park
+\[text-detection\]\[text-recognition\]
+
 **OCR in the Foundation Model Era: From Specialist Models to Unified Models**
 Zhiheng Li, Zongyang Ma, Jiaxian Chen, Cheng Cui, Yi Liu, Ziqi Zhang, Chunfeng Yuan, Bing Li, Xiang Bai, Weiming Hu
 \[text-detection\]\[text-recognition\]
@@ -384,6 +404,10 @@ Faias Satter, Sk. Md. Masudul Ahsan
 **P2TPO: Structure-Aligned Page-to-Token Credit Assignment for Full-Page Document Parsing**
 Yong Zu, Ninghua Yang, Zezhong Tan, Xinhong Ma, Ziqiang Dong, Yang Yang
 \[document-parsing\]
+
+**PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing**
+Cheng Cui, Zhichao Liu, Yubo Zhang, Mengjie Wang, Jiyu Zhuang, Yizhan Huang, Changda Zhou, Yannian Fu, Qunyi Xie, Xiaolong Ma, Hongbin Zhang, Yi Yang, Lei Jia
+\[formula-recognition\]\[document-parsing\]\[text-detection\]\[text-recognition\]
 
 **PaDoc: Layout-Grounded Parallel Decoding for Document Parsing**
 Hao Yu, Jiabo Zhan, Kang Liu, Linnan Zhao, Dongxu Yue, Rui Chen, Jinglin Wang, Chong Sun, Chen Li, Jing Lyu, Chun Yuan
@@ -520,6 +544,10 @@ Achyuth P, Kahaan Shah, Chetan Arora
 **What Not to Erase: Saliency-Constrained Augmentation for Low-Resource Handwritten Character Recognition**
 Paraskevi Platanou, John Pavlopoulos
 \[handwriting-recognition\]\[text-recognition\]
+
+**What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records**
+Ashraf Abdul-Muumin, Himanshu Tripathi, Aniruddha Chattopadhyay, Md Erfan, Ahmed Ryan, Yuxin Zi, Baaba-Yakuub Abdul-Muumin, Noorbakhsh Amiri Golilarz, Md Rayhanur Rahman, Kaushik Roy
+\[other\]
 
 **When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents**
 Marina Gardella, Camilo Mari{ñ}o, Diego Belzarena, Ignacio Ram{í}rez, Gregory Randall, Jean-Michel Morel
