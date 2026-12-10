@@ -61,6 +61,10 @@ Sadab Shiper, Tawsif Tashwar Dipto, Mir Md Inzamam, Eshat Tanzeem
 Ruoran Xu, Yilun Zhao, Ziyu Chen, Xiaoqiang kang, Arman Cohan
 \[document-vqa\]
 
+**Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis**
+Mehmet Tutar, Serdar Ciftci
+\[handwriting-recognition\]\[text-recognition\]
+
 **Building and Auditing Chemical Datasets with LLMs: A General LLM-as-a-Judge Framework Applied to Homogeneous Catalytic PET Depolymerisation**
 Muhammad bin Javaid, Karim K. Ben Hicham, Enkhnyam Battulga, Alexander Mitsos, Martin Grohe
 \[document-parsing\]
@@ -77,6 +81,10 @@ Genpei Zhang
 Rihui Jin, Jun Wang, chengyuan zhu, Liang Mingyu, Yue Gao, Li Yunxuan, Kuicai Dong, Guilin Qi, Lin Ren, Yongrui Chen, Xinbang Dai, Jiaqi Li, Tongtong Wu, Gholamreza Haffari
 \[formula-recognition\]\[document-parsing\]
 
+**CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models**
+Jiaxin Duan, Shuai Zhao, Dian Jiao, Jiabing Leng
+\[document-parsing\]\[text-recognition\]
+
 **Color Independent Word Segmentation From Transcribed Bangla Passages**
 Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
 \[handwriting-recognition\]\[text-recognition\]
@@ -88,6 +96,10 @@ Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 **Cross-Domain Few-Shot Writer Adaptation for Real-World Handwritten Mathematical Expression Recognition**
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
+
+**CzurDoc: A Two-Stage Multitask Pipeline for Document Rectification and Mode-Conditioned Enhancement**
+Tianyu Huang, Haowei Li, Kaikai Pang, Nannan Teng, Zhiwei Wang, Chunyu Xi, Kang Zhou, Baozhu Zou
+\[text-recognition\]
 
 **Dataset Distillation for Handwritten Text Recognition: An Empirical Study**
 Félix Fuentes-Hurtado, Aric Ayllón, Juan C. Alfaro
@@ -245,6 +257,14 @@ Islam Mesabah, Ali Elhosary, Priyabanta Sandulu, Darko Obradovic, Sebastian J. V
 Robin Hollifeldt, Tianru Zhang, Jessica Ström, Ekta Vats
 \[handwriting-recognition\]\[text-recognition\]
 
+**GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing**
+Pius Horn, Janis Keuper
+\[formula-recognition\]\[document-parsing\]\[text-recognition\]
+
+**HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration**
+Zhiming Hu, Angela Ye, Ran Zhang, Tristan Ty Aumentado-Armstrong, Samrudhdhi B. Rangrej, Faraz Ali, Dong Huo, Konstantinos Derpanis, Alex Levinshtein, Iqbal Mohomed
+\[text-spotting\]\[text-recognition\]
+
 **Handwritten Text Recognition Lives in the High-Pixel Variance Subspace**
 Carlos Garrido-Munoz, Jorge Calvo-Zaragoza
 \[handwriting-recognition\]\[text-recognition\]
@@ -283,6 +303,10 @@ Jimmy Mendez, Matteo Cargnelutti, David Lowry-Duda, Catherine Brobston, Salwa Is
 
 **Institutional Newspapers Pipeline: Deriving billions of high quality tokens from historical newspapers**
 Matteo Cargnelutti, Catherine Brobston, Eben English, Jake Sadow, Kacie Bailey, Greg Leppert, Amanda Watson, Jessica Chapel, Jonathan Zittrain
+\[text-recognition\]
+
+**IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models**
+Yirui Zhan, Ji Deng, Jun Gao
 \[text-recognition\]
 
 **Jina-OCR-v1: Efficient Document Parsing with Speculative Decoding and Dense Verifiable Rewards**
@@ -425,6 +449,10 @@ Akshata A Bhat, Sharath Naganna, Saiful Haq, Prashant Khatri, Krishna Chaitanya 
 Faxian Wan, Xiaocui Yang, Yifan Cao, Shi Feng, Daling Wang, Yifei Zhang
 \[text-recognition\]
 
+**Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats**
+Sai Yashwant, Siddhartha Jain, Shreyash Gupta, Aswin Samayapurathan, Shubham
+\[text-recognition\]
+
 **Sketch2Sim: an end-to-end modular framework for hand-drawn circuit analysis**
 Mohammad Kawsar, Al Amin Islam Ridoy, Md Rakib Hossain, Farzana Akter, AKM Bahalul Haque, Rejwan Bin Sulaiman, Mohammed Amin Almaiah
 \[handwriting-recognition\]\[text-recognition\]
@@ -448,6 +476,10 @@ Xiubo Liang, Jinxing Han, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang
 **State-Conditioned Visual Evidence Retrieval for Fine-Grained Perception in Document Vision-Language Models**
 Mingxu Chai, Chenyu Liu, Ziyu Shen, Jiazheng Zhang, Kaidi Zhang, Ruoyu Chen, Jun Long, Jihua Kang, Tao Gui, Qi Zhang
 \[formula-recognition\]\[document-parsing\]
+
+**Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents**
+Shi Chen, Hayato Aida, Makoto Morinaga, Kosuke Arima
+\[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
 
 **SupGRPO: Enhancing GRPO with Matching-based Online SFT for Text Spotting**
 Xudong Xie, Yuzhe Li, Jing Shi, Zhifei Zhang, Curtis Wigington, Zhaowen Wang
@@ -520,6 +552,10 @@ Achyuth P, Kahaan Shah, Chetan Arora
 **What Not to Erase: Saliency-Constrained Augmentation for Low-Resource Handwritten Character Recognition**
 Paraskevi Platanou, John Pavlopoulos
 \[handwriting-recognition\]\[text-recognition\]
+
+**What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records**
+Ashraf Abdul-Muumin, Himanshu Tripathi, Aniruddha Chattopadhyay, Md Erfan, Ahmed Ryan, Yuxin Zi, Baaba-Yakuub Abdul-Muumin, Noorbakhsh Amiri Golilarz, Md Rayhanur Rahman, Kaushik Roy
+\[other\]
 
 **When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents**
 Marina Gardella, Camilo Mari{ñ}o, Diego Belzarena, Ignacio Ram{í}rez, Gregory Randall, Jean-Michel Morel

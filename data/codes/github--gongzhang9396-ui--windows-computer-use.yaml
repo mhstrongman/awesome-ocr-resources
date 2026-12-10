@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:gongzhang9396-ui/windows-computer-use
+kind: code
+name: gongzhang9396-ui/windows-computer-use
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: Lightweight Windows desktop Computer Use MCP engine (~20ms capture, UIA SoM, native WinRT OCR,
+  zero-OpenCV icon matching, stateful desktop_run_code, opt-in demo recorder).
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/gongzhang9396-ui/windows-computer-use
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/gongzhang9396-ui/windows-computer-use
+  discovered_via: github
+  discovered_at: '2026-12-10'
+  source_id: R_kgDOWG_omg
+  source_metadata:
+    repository: gongzhang9396-ui/windows-computer-use
+    stars: 14
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: gongzhang9396-ui/windows-computer-use
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active
