@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:kinggod899/zzz-auction-predictor
+kind: code
+name: kinggod899/zzz-auction-predictor
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: 拍卖大亨实时价值预测器 | 悬浮 HUD · 多场馆 · 12x10 盘面 OCR + 约束蒙特卡洛
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/kinggod899/zzz-auction-predictor
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/kinggod899/zzz-auction-predictor
+  discovered_via: github
+  discovered_at: '2026-12-10'
+  source_id: R_kgDOWG8Hkw
+  source_metadata:
+    repository: kinggod899/zzz-auction-predictor
+    stars: 20
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: kinggod899/zzz-auction-predictor
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:yusixian/yorozuya
+kind: code
+name: yusixian/yorozuya
+released_at:
+  value: '2026-12-05'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: Local-first BYOK multimodal AI toolbox for daily life in Japan (Android Jetpack Compose + optional
+  Next.js self-hosted portal)
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/yusixian/yorozuya
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/yusixian/yorozuya
+  discovered_via: github
+  discovered_at: '2026-12-10'
+  source_id: R_kgDOWICjkg
+  source_metadata:
+    repository: yusixian/yorozuya
+    stars: 10
+    language: Kotlin
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: yusixian/yorozuya
+landmark: false
+programming_languages:
+- Kotlin
+maintenance_status: active

@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:NoahTan915/ScanSense-Local-RAG
+kind: code
+name: NoahTan915/ScanSense-Local-RAG
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: A privacy-first internal document chatbot that uses OCR to read scanned image-based PDFs and
+  runs a local LLM via Ollama with JWT authentication—requiring zero external API calls.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/NoahTan915/ScanSense-Local-RAG
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/NoahTan915/ScanSense-Local-RAG
+  discovered_via: github
+  discovered_at: '2026-12-10'
+  source_id: R_kgDOWLOhCA
+  source_metadata:
+    repository: NoahTan915/ScanSense-Local-RAG
+    stars: 12
+    language: JavaScript
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: NoahTan915/ScanSense-Local-RAG
+landmark: false
+programming_languages:
+- JavaScript
+maintenance_status: active

@@ -4,6 +4,10 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [znlgis/opengis-skills / ai/SKILL.md](https://github.com/znlgis/opengis-skills/blob/001fc22489400ecca761f277bb191c7fd8ad2dd3/ai/SKILL.md) | 2026-12-10 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [magnus919/agent-skills / llamaindex/SKILL.md](https://github.com/magnus919/agent-skills/blob/6b169e1500457cb6f4828ec4cd98bb5205db3ca0/llamaindex/SKILL.md) | 2026-12-10 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [langbot-app/LangBot / src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md](https://github.com/langbot-app/LangBot/blob/5fe2b78f7dca6e32291bdec6281a4ebe3a199017/src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md) | 2026-12-10 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [databricks/databricks-agent-skills / skills/databricks-jobs/SKILL.md](https://github.com/databricks/databricks-agent-skills/blob/9c4d20f658540d68566312bc7e7487d42ca83726/skills/databricks-jobs/SKILL.md) | 2026-12-10 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [zc310/ofd / SKILL.md](https://github.com/zc310/ofd/blob/8584495ab09208882999dff0e8567db273e9658d/SKILL.md) | 2026-11-18 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [LeoYeAI/agent-master-skills / skills/openocr-skill/SKILL.md](https://github.com/LeoYeAI/agent-master-skills/blob/7de36622d808ebc0c472a6562e93c298a8ea368f/skills/openocr-skill/SKILL.md) | 2026-11-18 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [LeoYeAI/agent-master-skills / skills/mineru-document-extractor/SKILL.md](https://github.com/LeoYeAI/agent-master-skills/blob/7de36622d808ebc0c472a6562e93c298a8ea368f/skills/mineru-document-extractor/SKILL.md) | 2026-11-18 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
