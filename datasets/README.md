@@ -4,6 +4,514 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [twmht/tw-ocr-pipeline-bench](https://huggingface.co/datasets/twmht/tw-ocr-pipeline-bench) | 2026-12-11 | document-layout-analysis, text-recognition | candidate | 
+	
+		
+	
+	
+		tw-ocr-pipeline-bench
+	
+
+A Traditional Chinese OCR benchmark for document pipelines, not just recognisers. Pages look like
+what an office actually scans: reports with phone chat screenshots pasted in, photos of signboards,
+copies of certificates, official letters sent by fax, tables photographed on a desk. Each page is a PDF,
+some born-digital (with a text layer) and some image-only, so a pipeline's routing, layout detection and
+cropping are tested together with the OCR model.… See the full description on the dataset page: https://huggingface.co/datasets/twmht/tw-ocr-pipeline-bench. |
+| [Jiayou124/halo-ft-nemotron-newspaper-ocr-data](https://huggingface.co/datasets/Jiayou124/halo-ft-nemotron-newspaper-ocr-data) | 2026-12-11 | text-recognition | candidate | 
+	
+		
+	
+	
+		Nemotron An Gaodhal OCR correction data
+	
+
+Made for the White Circle Halo Competition. Submission code
+The base model is nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16 at revision dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f. Pinned base model
+The source is An Gaodhal OCR Correction by ancatmara, distributed under CC BY-SA 4.0. The preparation filters overlapping lines and formats the raw OCR and corrected text as chat examples. The prepared data remains under CC BY-SA 4.0. Pinned An Gaodhal… See the full description on the dataset page: https://huggingface.co/datasets/Jiayou124/halo-ft-nemotron-newspaper-ocr-data. |
+| [AstroAadi/ocr_funsd_50](https://huggingface.co/datasets/AstroAadi/ocr_funsd_50) | 2026-12-11 | text-recognition | candidate | — |
+| [Zaideus/Raumania_OCR_AugmentedDataset](https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset) | 2026-12-10 | text-recognition | candidate | 
+	
+		
+	
+	
+		VLM OCR 2026 - Part 1
+	
+
+Dataset package version: v1. See manifest.json for split counts, provenance, image size ranges, and parquet checksums.
+
+	
+		
+	
+	
+		Public-data attribution
+	
+
+If public-source rows are included, retain their required attribution. CORD is licensed CC-BY-4.0 and requires attribution; SROIE is MIT and requires its license notice. Check the original dataset terms and include the appropriate source credits before redistribution.
+The parquet files preserve the… See the full description on the dataset page: https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset. |
+| [gia3or/vlm-ocr-v3-32domains](https://huggingface.co/datasets/gia3or/vlm-ocr-v3-32domains) | 2026-12-10 | text-recognition | candidate | — |
+| [gia3or/vlm-ocr-extra-30domains](https://huggingface.co/datasets/gia3or/vlm-ocr-extra-30domains) | 2026-12-10 | text-recognition | candidate | — |
+| [Anhabc123/vlm-ocr-synth-v2](https://huggingface.co/datasets/Anhabc123/vlm-ocr-synth-v2) | 2026-12-10 | text-recognition | candidate | — |
+| [vishnujha/tirhuta-mithilakshar-historical-ocr](https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		Tirhuta (Mithilakshar) Synthetic Archival OCR Dataset & Locked Historical Benchmark
+	
+
+Open-source archival training dataset and locked real-manuscript evaluation benchmark for word- and line-level Optical Character Recognition of historical Tirhuta (Mithilakshar) manuscripts—the traditional script of the Maithili language.
+
+	
+		
+	
+	
+		Dataset Configurations
+	
+
+
+historical_benchmark (Locked Real Manuscript Evaluation, N = 98 crops across 6 plates):
+adapt (N = 24): Few-shot… See the full description on the dataset page: https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr. |
+| [viai957/us-federal-fiscal-ocr](https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		US Treasury Bulletin Scans, 1939-1995
+	
+
+Page images of the US Treasury Bulletin (a monthly, later quarterly, statistical publication of the US Department of the Treasury), re-rendered from Internet Archive scans, with the Internet Archive's own OCR lines
+and a second, independent machine-OCR label set (PaddleOCR PP-OCRv6) with line polygons and confidences. Document-disjoint splits by year block, with an explicit exclusion of the OfficeQA benchmark documents.
+This repository is… See the full description on the dataset page: https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr. |
+| [PleIAs/SYNTH-OCR](https://huggingface.co/datasets/PleIAs/SYNTH-OCR) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		SYNTH-OCR
+	
+
+SYNTH-OCR is a synthetic pretraining dataset for document processing comprising 104,973 pages generated from SYNTH, Pleias commercial product for designing synthetic data.
+SYNTH-OCR relies on generalized backtranslation: ground truth is known by construction, being initially created by a text generator through a set of conditional seeds. It includes a generated page, several core features and a training target in JSON covering both general document structure and… See the full description on the dataset page: https://huggingface.co/datasets/PleIAs/SYNTH-OCR. |
+| [mad-dog/ocr-sample-dataset](https://huggingface.co/datasets/mad-dog/ocr-sample-dataset) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		Sample Dataset
+	
+
+
+	
+		
+	
+	
+		Description
+	
+
+A sample dataset created to explore dataset hosting on Hugging Face.
+
+	
+		
+	
+	
+		Format
+	
+
+CSV
+
+	
+		
+	
+	
+		Intended Use
+	
+
+Learning and experimentation with dataset loading and processing.
+
+	
+		
+	
+	
+		Data Source
+	
+
+Locally generated sample data.
+
+	
+		
+	
+	
+		Limitations
+	
+
+This is a demonstration dataset, not a benchmark dataset.
+ |
+| [kkaurreyansh/project-document-ocr](https://huggingface.co/datasets/kkaurreyansh/project-document-ocr) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Text Tabular Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+A documented Document OCR data-preparation workflow for Text Tabular records. The bundled rows demonstrate the schema and validation path rather than pretending to be a full training corpus.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+load_data.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small, human-readable records for checking the schema.… See the full description on the dataset page: https://huggingface.co/datasets/kkaurreyansh/project-document-ocr. |
+| [khh0106/middle-eval-OCRBench](https://huggingface.co/datasets/khh0106/middle-eval-OCRBench) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		middle-eval-OCRBench
+	
+
+1000 records in default / test.
+Source: echo840/OCRBench
+at revision 92a54bd1384387c178d5a07140a2d85e0a3d12e1; source split contains 1000 records.
+The Parquet file embeds the original image bytes. Native fields, native IDs,
+answer order, choices and conversations are preserved. Additional fields:
+sample_id, source_index, source_revision, images, image_sha256, num_images.
+See manifest.json for source positions, selection order, feature schema,
+record/image… See the full description on the dataset page: https://huggingface.co/datasets/khh0106/middle-eval-OCRBench. |
+| [DattoResearch/retail-shelf-packaging-ocr-sample](https://huggingface.co/datasets/DattoResearch/retail-shelf-packaging-ocr-sample) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		Retail Shelf & Packaging Imagery (OCR-ready, CC0/CC-BY)
+	
+
+Sample: 100 of 299 rows. Full pack: 299 rows · 31.6 MB · catalog: retail-shelf-packaging-ocr
+
+	
+		
+
+
+
+
+		
+Rows
+299
+
+
+Annotations
+0
+
+
+Pack size
+31.6 MB
+
+
+Task
+computer_vision
+
+
+Coordinates
+0–1000 normalized (origin top-left)
+
+
+License
+CC0 / Public Domain / CC-BY
+
+
+Column count
+17
+
+
+	
+
+
+	
+		
+	
+	
+		Splits (deterministic, group-safe)
+	
+
+
+	
+		
+split
+rows
+share
+
+
+		
+test
+29
+9.7%
+
+
+train
+241
+80.6%
+
+
+val
+29
+9.7%
+
+
+	
+
+Splits are… See the full description on the dataset page: https://huggingface.co/datasets/DattoResearch/retail-shelf-packaging-ocr-sample. |
+| [DattoResearch/invoice-receipt-document-parsing-sample](https://huggingface.co/datasets/DattoResearch/invoice-receipt-document-parsing-sample) | 2026-12-08 | document-parsing | candidate | 
+	
+		
+	
+	
+		Invoice & Receipt Document Parsing (Grounded JSON)
+	
+
+Sample: 100 of 6,000 rows. Full pack: 6,000 rows · 206.3 MB · catalog: invoice-receipt-document-parsing
+
+	
+		
+
+
+
+
+		
+Rows
+6,000
+
+
+Annotations
+42,000
+
+
+Pack size
+206.3 MB
+
+
+Task
+document_parsing
+
+
+Coordinates
+0–1000 normalized (origin top-left)
+
+
+License
+MIT (template)
+
+
+Column count
+17
+
+
+	
+
+
+	
+		
+	
+	
+		Splits (deterministic, group-safe)
+	
+
+
+	
+		
+split
+rows
+share
+
+
+		
+test
+600
+10.0%
+
+
+train
+4,800
+80.0%
+
+
+val
+600
+10.0%
+
+
+	
+
+Splits… See the full description on the dataset page: https://huggingface.co/datasets/DattoResearch/invoice-receipt-document-parsing-sample. |
+| [DattoResearch/016-medical-lab-prescription-document-ocr-sample](https://huggingface.co/datasets/DattoResearch/016-medical-lab-prescription-document-ocr-sample) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		Medical Lab & Prescription Document OCR (Synthetic, Non-PII)
+	
+
+Sample: 100 of 4,020 rows. Full pack: 4,020 rows · 89.0 MB · catalog: medical-lab-prescription-document-ocr
+
+	
+		
+
+
+
+
+		
+Rows
+4,020
+
+
+Annotations
+67,850
+
+
+Pack size
+89.0 MB
+
+
+Task
+document_parsing
+
+
+Coordinates
+0–1000 normalized (origin top-left)
+
+
+License
+MIT (synthetic templates)
+
+
+Column count
+17
+
+
+	
+
+
+	
+		
+	
+	
+		Splits (deterministic, group-safe)
+	
+
+
+	
+		
+split
+rows
+share
+
+
+		
+test
+402
+10.0%
+
+
+train
+3,216
+80.0%… See the full description on the dataset page: https://huggingface.co/datasets/DattoResearch/016-medical-lab-prescription-document-ocr-sample. |
+| [Arko007/zenyx-vis-ocrcrops](https://huggingface.co/datasets/Arko007/zenyx-vis-ocrcrops) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		zenyx-vis-ocrcrops
+	
+
+Read the text in a cropped synthetic document block.
+Schema: image, instruction, response, source, id. One image, one instruction and one response per row; every instruction and response is at most 372 tokens of the DeepSeek-V4 tokenizer (rows that did not fit were dropped, not truncated). Images are at most 1280 px on the long side. Rows: 8,568 (8,519 train, 49 validation = a hash-selected 0.5% of the same pool, not independent).
+Block crops of… See the full description on the dataset page: https://huggingface.co/datasets/Arko007/zenyx-vis-ocrcrops. |
+| [TilQazyna/Til-OCR-Books-Eval-KK-v1](https://huggingface.co/datasets/TilQazyna/Til-OCR-Books-Eval-KK-v1) | 2026-12-07 | text-recognition | candidate | 
+	
+		
+	
+	
+		Til-OCR-Books-Eval-KK-v1
+	
+
+Small benchmark for OCR of Kazakh book pages by multimodal LLMs.
+
+2 books, 10 pages each (book_1106063, book_1106087).
+0-raw/ source page images, 1-eval/ evaluation page images, 3-gold/ gold transcriptions.
+2-model_res/ outputs of gemma-4-26b-a4b-it, gemma-4-31b-it and qwen3-vl-8b-instruct.
+evaluation_report.md CER/WER per page and model.
+scripts/ OCR and scoring scripts (API key is read from OPENROUTER_API_KEY).
+
+Page images are excerpts of third-party… See the full description on the dataset page: https://huggingface.co/datasets/TilQazyna/Til-OCR-Books-Eval-KK-v1. |
+| [Structmint/scanned-pdf-and-receipt-ocr-benchmark](https://huggingface.co/datasets/Structmint/scanned-pdf-and-receipt-ocr-benchmark) | 2026-12-07 | text-recognition | candidate | 
+	
+		
+	
+	
+		Scanned PDF, Hybrid Document & Receipt OCR Benchmark (Zero-PII)
+	
+
+A reproducible, 100% synthetic, zero-PII OCR & Hybrid PDF Extraction evaluation dataset covering the exact edge cases that break naive OCR and text-only PDF extractors in production:
+
+Skewed 2-page scanned B2B invoices (±1.2°–1.4° tilt + scanner speckling + Gaussian blur + tightly kerned sans-serif headings)
+Hybrid digital + scanned PDFs (Page 1 crisp digital text layer + Page 2 rasterized fee schedule)
+180°… See the full description on the dataset page: https://huggingface.co/datasets/Structmint/scanned-pdf-and-receipt-ocr-benchmark. |
+| [oneiron-dev/ja-ocr-tech-tree](https://huggingface.co/datasets/oneiron-dev/ja-ocr-tech-tree) | 2026-12-06 | text-recognition | candidate | 
+
+
+
+	
+		
+	
+	
+		Japanese Document and Receipt OCR Tech Tree
+	
+
+
+
+
+
+Built by Oneiron (oneiron-dev).
+This dataset packages our reproducible, Apache-2.0 Japanese OCR benchmark tables, machine-readable results (benchmarks.json), stdlib-only production router (ja_ocr_router.py), frozen single-pass confidence calibrator (receipt_calibrator_v1.json + calibrate_receipt.py), and conformal per-store recalibration / shift monitor (crc_recalibrate_monitor.py), all measured on a single 24 GB RTX 4090 GPU… See the full description on the dataset page: https://huggingface.co/datasets/oneiron-dev/ja-ocr-tech-tree. |
+| [foliokestrel/finland-historical-press-ocr-lines](https://huggingface.co/datasets/foliokestrel/finland-historical-press-ocr-lines) | 2026-12-06 | text-recognition | candidate | 
+	
+		
+	
+	
+		Finnish and Swedish historical press OCR lines
+	
+
+Inspect 4,609 lines of printed text from 27 Finnish and Swedish publications held by the National Library of Finland. Each row pairs a line image with its NewsEye source transcription and a reading from the bilingual OCR model. Use the images to review transcription differences, evaluate a line recognizer or trace a reading to the original digitized issue. Open the OCR model · Search the same pages by phrase
+In this line from… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/finland-historical-press-ocr-lines. |
+| [linzialessandro/math-ocr-data](https://huggingface.co/datasets/linzialessandro/math-ocr-data) | 2026-12-05 | formula-recognition, handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		math-ocr-data
+	
+
+Images of mathematical formulas paired with LaTeX, prepared for fine-tuning a
+small vision-language model to transcribe handwritten and printed math. This
+is the training and evaluation set of
+linzialessandro/ml-learning.
+The files are exactly what that repo's scripts/prepare_data.py produces.
+The dataset viewer below is a 6-example preview (the same samples as the
+GitHub README hero image). The full 105,078 examples are in the .tar
+files at the repo root.
+Overall… See the full description on the dataset page: https://huggingface.co/datasets/linzialessandro/math-ocr-data. |
 | [P-mod-open v0](https://huggingface.co/datasets/HeOCR/p-mod-open-v0) | 2026-11-24 | text-recognition | candidate | Benchmark for modern unpointed Hebrew OCR with 31 pages and 65 images. [Zenodo DOI](https://doi.org/10.5281/zenodo.24505278) · [Leaderboard](https://huggingface.co/spaces/HeOCR/hebrew-ocr-leaderboard) · [heocr-bench](https://github.com/HeOCR/heocr-bench). |
 | [vinhpx/mixed-ocr](https://huggingface.co/datasets/vinhpx/mixed-ocr) | 2026-11-23 | text-recognition | candidate | — |
 | [siba4442/odia-ocr-benchmark-50](https://huggingface.co/datasets/siba4442/odia-ocr-benchmark-50) | 2026-11-23 | text-recognition | candidate | 

@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:DattoResearch/invoice-receipt-document-parsing-sample
+kind: dataset
+name: DattoResearch/invoice-receipt-document-parsing-sample
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tInvoice & Receipt Document Parsing (Grounded JSON)\n\t\n\nSample: 100\
+  \ of 6,000 rows. Full pack: 6,000 rows · 206.3 MB · catalog: invoice-receipt-document-parsing\n\n\t\n\
+  \t\t\n\n\n\n\n\t\t\nRows\n6,000\n\n\nAnnotations\n42,000\n\n\nPack size\n206.3 MB\n\n\nTask\ndocument_parsing\n\
+  \n\nCoordinates\n0–1000 normalized (origin top-left)\n\n\nLicense\nMIT (template)\n\n\nColumn count\n\
+  17\n\n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tSplits (deterministic, group-safe)\n\t\n\n\n\t\n\t\t\nsplit\n\
+  rows\nshare\n\n\n\t\t\ntest\n600\n10.0%\n\n\ntrain\n4,800\n80.0%\n\n\nval\n600\n10.0%\n\n\n\t\n\nSplits…\
+  \ See the full description on the dataset page: https://huggingface.co/datasets/DattoResearch/invoice-receipt-document-parsing-sample."
+tasks:
+- document-parsing
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/DattoResearch/invoice-receipt-document-parsing-sample
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/DattoResearch/invoice-receipt-document-parsing-sample
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: DattoResearch/invoice-receipt-document-parsing-sample
+  source_metadata:
+    repository_id: DattoResearch/invoice-receipt-document-parsing-sample
+    downloads: 81
+    likes: 0
+    query: document parsing
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: DattoResearch
+repository_id: DattoResearch/invoice-receipt-document-parsing-sample
+usage: []
+annotations: []
+access: unknown
