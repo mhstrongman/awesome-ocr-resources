@@ -4,6 +4,48 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Wingery/qwen3-vl-2b-ocr-v32-v31cfg](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v32-v31cfg) | 2026-12-11 | text-recognition | candidate | — |
+| [Wingery/qwen3-vl-2b-ocr-v32-soup70-30](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v32-soup70-30) | 2026-12-11 | text-recognition | candidate | — |
+| [Wingery/qwen3-vl-2b-ocr-v113-promptv3-ep3](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v113-promptv3-ep3) | 2026-12-11 | text-recognition | candidate | — |
+| [tranthebinh123/qwen2-vl-2b-ocr-v2](https://huggingface.co/tranthebinh123/qwen2-vl-2b-ocr-v2) | 2026-12-11 | text-recognition | candidate | — |
+| [TICO0112/vlm-ocr-r03](https://huggingface.co/TICO0112/vlm-ocr-r03) | 2026-12-11 | text-recognition | candidate | — |
+| [TICO0112/vlm-ocr-r02](https://huggingface.co/TICO0112/vlm-ocr-r02) | 2026-12-11 | text-recognition | candidate | — |
+| [tanphongsudo/qwen35-2b-vlm-ocr-exp13a-frac-0p50-1364858ca4](https://huggingface.co/tanphongsudo/qwen35-2b-vlm-ocr-exp13a-frac-0p50-1364858ca4) | 2026-12-11 | text-recognition | candidate | — |
+| [tanphongsudo/qwen35-2b-vlm-ocr-exp12a-v6-6200-21mp-s777](https://huggingface.co/tanphongsudo/qwen35-2b-vlm-ocr-exp12a-v6-6200-21mp-s777) | 2026-12-11 | text-recognition | candidate | — |
+| [Smiling17/qwen35-2b-ocr-wise-v5-a08](https://huggingface.co/Smiling17/qwen35-2b-ocr-wise-v5-a08) | 2026-12-11 | text-recognition | candidate | — |
+| [Smiling17/qwen35-2b-ocr-v5-merged](https://huggingface.co/Smiling17/qwen35-2b-ocr-v5-merged) | 2026-12-11 | text-recognition | candidate | — |
+| [Ramkan7/DeepSeek-OCR-2-Indic](https://huggingface.co/Ramkan7/DeepSeek-OCR-2-Indic) | 2026-12-11 | handwriting-recognition, text-recognition | candidate | — |
+| [Ramkan7/DeepSeek-OCR-2-Hindi](https://huggingface.co/Ramkan7/DeepSeek-OCR-2-Hindi) | 2026-12-11 | text-recognition | candidate | — |
+| [prithivMLmods/chandra-ocr-2-XL-GGUF](https://huggingface.co/prithivMLmods/chandra-ocr-2-XL-GGUF) | 2026-12-11 | text-recognition | candidate | — |
+| [OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms](https://huggingface.co/OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms) | 2026-12-11 | text-recognition | candidate | — |
+| [minhcomscihcmut/qwen3-vl-2b-ocr-lora-v5](https://huggingface.co/minhcomscihcmut/qwen3-vl-2b-ocr-lora-v5) | 2026-12-11 | text-recognition | candidate | — |
+| [mahiru0612/mini-ocr-qwen3vl-2b-v4-ablation_p1_5050](https://huggingface.co/mahiru0612/mini-ocr-qwen3vl-2b-v4-ablation_p1_5050) | 2026-12-11 | text-recognition | candidate | — |
+| [Kushim-Jiang/ids-ocr](https://huggingface.co/Kushim-Jiang/ids-ocr) | 2026-12-11 | text-recognition | candidate | — |
+| [kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast](https://huggingface.co/kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast) | 2026-12-11 | text-recognition | candidate | — |
+| [Jiayou124/halo-ft-nemotron-newspaper-ocr-adapter](https://huggingface.co/Jiayou124/halo-ft-nemotron-newspaper-ocr-adapter) | 2026-12-11 | text-recognition | candidate | — |
+| [IteraCompute/Unlimited-OCR-2-NVFP4](https://huggingface.co/IteraCompute/Unlimited-OCR-2-NVFP4) | 2026-12-11 | text-recognition | candidate | — |
+| [IteraCompute/Unlimited-OCR-2-MXFP4](https://huggingface.co/IteraCompute/Unlimited-OCR-2-MXFP4) | 2026-12-11 | text-recognition | candidate | — |
+| [GiaphuNg/smolvlm2-2.2b-htkt-ocr-lora-v1](https://huggingface.co/GiaphuNg/smolvlm2-2.2b-htkt-ocr-lora-v1) | 2026-12-11 | text-recognition | candidate | — |
+| [giabaots12/vlm-ocr-lora-v3](https://huggingface.co/giabaots12/vlm-ocr-lora-v3) | 2026-12-11 | text-recognition | candidate | — |
+| [gia3or/vlm-ocr-v3-lora-clean](https://huggingface.co/gia3or/vlm-ocr-v3-lora-clean) | 2026-12-11 | text-recognition | candidate | — |
+| [Fathy777/English_OCR_gemma3](https://huggingface.co/Fathy777/English_OCR_gemma3) | 2026-12-11 | text-recognition | candidate | — |
+| [empero-ai/Quark-150M-OCR-SFT](https://huggingface.co/empero-ai/Quark-150M-OCR-SFT) | 2026-12-11 | text-recognition | candidate | — |
+| [empero-ai/Quark-150M-OCR-RL](https://huggingface.co/empero-ai/Quark-150M-OCR-RL) | 2026-12-11 | text-recognition | candidate | — |
+| [Bonsai1/chandra-ocr-2-letters](https://huggingface.co/Bonsai1/chandra-ocr-2-letters) | 2026-12-11 | handwriting-recognition, text-recognition | candidate | — |
+| [truongdogki/qwen2-vl-2b-ocr-lora](https://huggingface.co/truongdogki/qwen2-vl-2b-ocr-lora) | 2026-12-10 | text-recognition | candidate | — |
+| [ramorca/pp-ocrv6-medium-rec-bressay](https://huggingface.co/ramorca/pp-ocrv6-medium-rec-bressay) | 2026-12-10 | handwriting-recognition, text-recognition | candidate | — |
+| [prithivMLmods/OCRia-1-XL-GGUF](https://huggingface.co/prithivMLmods/OCRia-1-XL-GGUF) | 2026-12-10 | text-recognition | candidate | — |
+| [minhphune/qwen3-vl-2b-ocr-v31-v5ood10000-r32-1p5ep](https://huggingface.co/minhphune/qwen3-vl-2b-ocr-v31-v5ood10000-r32-1p5ep) | 2026-12-10 | text-recognition | candidate | — |
+| [l3mon3/raumania-qwen2-vl-2b-ocr-lora](https://huggingface.co/l3mon3/raumania-qwen2-vl-2b-ocr-lora) | 2026-12-10 | text-recognition | candidate | — |
+| [Kus669/ViSceT5-9aafc6b-viocrvqa-base-ocr6-bs16x1-lr1e-4](https://huggingface.co/Kus669/ViSceT5-9aafc6b-viocrvqa-base-ocr6-bs16x1-lr1e-4) | 2026-12-10 | text-recognition | candidate | — |
+| [kien-droid/qwen35-2b-htkt-ocr-lora-v0](https://huggingface.co/kien-droid/qwen35-2b-htkt-ocr-lora-v0) | 2026-12-10 | text-recognition | candidate | — |
+| [gia3or/vlm-ocr-v3-merged](https://huggingface.co/gia3or/vlm-ocr-v3-merged) | 2026-12-10 | text-recognition | candidate | — |
+| [gia3or/vlm-ocr-v3-lora](https://huggingface.co/gia3or/vlm-ocr-v3-lora) | 2026-12-10 | text-recognition | candidate | — |
+| [atonlee/Qoamo-OCR](https://huggingface.co/atonlee/Qoamo-OCR) | 2026-12-10 | text-recognition | candidate | — |
+| [Uzhi-AI/Uzhi-OCR-Luma-3.1](https://huggingface.co/Uzhi-AI/Uzhi-OCR-Luma-3.1) | 2026-12-08 | text-recognition | candidate | — |
+| [PleIAs/Pleias-OCR-Extended](https://huggingface.co/PleIAs/Pleias-OCR-Extended) | 2026-12-08 | handwriting-recognition, text-recognition | candidate | — |
+| [PleIAs/Pleias-OCR](https://huggingface.co/PleIAs/Pleias-OCR) | 2026-12-08 | formula-recognition, handwriting-recognition, text-recognition | candidate | — |
+| [Uzhi-AI/Uzhi-OCR-Prism-3.2](https://huggingface.co/Uzhi-AI/Uzhi-OCR-Prism-3.2) | 2026-12-07 | formula-recognition, text-recognition | candidate | — |
 | [yyuchen/kha-white-ocr-bfmodel](https://huggingface.co/yyuchen/kha-white-ocr-bfmodel) | 2026-11-25 | text-recognition | candidate | — |
 | [softandsweet/paddlepaddle-pp-ocrv5-mobile-rngd-fxbx](https://huggingface.co/softandsweet/paddlepaddle-pp-ocrv5-mobile-rngd-fxbx) | 2026-11-25 | text-recognition | candidate | — |
 | [snowfluke/ppu-ocria-nano-models](https://huggingface.co/snowfluke/ppu-ocria-nano-models) | 2026-11-25 | text-recognition | candidate | — |
