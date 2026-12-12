@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:lucaspinto2k/lab-collection-kit-linux-id-ocr
+kind: code
+name: lucaspinto2k/lab-collection-kit-linux-id-ocr
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-12'
+last_verified_at: '2026-12-12'
+summary: Notes on Lab Sample Collection Identity Check, built with Linux Python ID OCR. 1. Run `pip install
+  -r requirements.txt`. 2. Start the document service on port 8082 and activate it. 3. Run `uvicorn main:app
+  --port 8000`. FaceOnLive face recognition and liveness on linux for lab-collection.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/lucaspinto2k/lab-collection-kit-linux-id-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/lucaspinto2k/lab-collection-kit-linux-id-ocr
+  discovered_via: github
+  discovered_at: '2026-12-12'
+  source_id: R_kgDOWO_MvA
+  source_metadata:
+    repository: lucaspinto2k/lab-collection-kit-linux-id-ocr
+    stars: 10
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: lucaspinto2k/lab-collection-kit-linux-id-ocr
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active
