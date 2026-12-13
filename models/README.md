@@ -4,6 +4,38 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [shreyamm/ocr-v3](https://huggingface.co/shreyamm/ocr-v3) | 2026-12-13 | text-recognition | candidate | — |
+| [saturngod/surya-ocr-2.5-shan](https://huggingface.co/saturngod/surya-ocr-2.5-shan) | 2026-12-13 | text-recognition | candidate | — |
+| [metrika-labs/PP-OCRv6_small_rec_cyrillic_safetensors](https://huggingface.co/metrika-labs/PP-OCRv6_small_rec_cyrillic_safetensors) | 2026-12-13 | text-recognition | candidate | — |
+| [metrika-labs/PP-OCRv6_small_rec_cyrillic_onnx](https://huggingface.co/metrika-labs/PP-OCRv6_small_rec_cyrillic_onnx) | 2026-12-13 | text-recognition | candidate | — |
+| [metrika-labs/PP-OCRv6_small_rec_cyrillic](https://huggingface.co/metrika-labs/PP-OCRv6_small_rec_cyrillic) | 2026-12-13 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-6-Autocorrect](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-6-Autocorrect) | 2026-12-13 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-6](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-6) | 2026-12-13 | text-recognition | candidate | — |
+| [imsobluu/thai-line-ocr](https://huggingface.co/imsobluu/thai-line-ocr) | 2026-12-13 | text-recognition | candidate | — |
+| [imsobluu/english-line-ocr](https://huggingface.co/imsobluu/english-line-ocr) | 2026-12-13 | text-recognition | candidate | — |
+| [ciddwd/baberu-ocr-v1.2-vision-int8-pc](https://huggingface.co/ciddwd/baberu-ocr-v1.2-vision-int8-pc) | 2026-12-13 | text-recognition | candidate | — |
+| [anusoft/openthai2.2-ocr-line-coreml-fp16](https://huggingface.co/anusoft/openthai2.2-ocr-line-coreml-fp16) | 2026-12-13 | text-recognition | candidate | — |
+| [AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8](https://huggingface.co/AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8) | 2026-12-13 | text-recognition | candidate | — |
+| [AceVikings/system-one-qwen3.5-9b-ocr-layout-fp8](https://huggingface.co/AceVikings/system-one-qwen3.5-9b-ocr-layout-fp8) | 2026-12-13 | text-recognition | candidate | — |
+| [AceVikings/system-one-qwen3.5-9b-ocr-layout](https://huggingface.co/AceVikings/system-one-qwen3.5-9b-ocr-layout) | 2026-12-13 | text-recognition | candidate | — |
+| [Ywooo/carplate-ocr](https://huggingface.co/Ywooo/carplate-ocr) | 2026-12-12 | text-recognition | candidate | — |
+| [SS-AI-Advance/Stockmark-OCR-GGUF](https://huggingface.co/SS-AI-Advance/Stockmark-OCR-GGUF) | 2026-12-12 | text-recognition | candidate | — |
+| [rahat216/Qwen3-VL-8B-Bangla-Deed-OCR](https://huggingface.co/rahat216/Qwen3-VL-8B-Bangla-Deed-OCR) | 2026-12-12 | text-recognition | candidate | — |
+| [mradermacher/Ultimate-OCR-5-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-5-GGUF) | 2026-12-12 | handwriting-recognition, text-recognition | candidate | — |
+| [mradermacher/Ultimate-OCR-5-Autocorrect-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-5-Autocorrect-GGUF) | 2026-12-12 | handwriting-recognition, text-recognition | candidate | — |
+| [Hamusssss12/aksara-ocr-v6-4](https://huggingface.co/Hamusssss12/aksara-ocr-v6-4) | 2026-12-12 | text-recognition | candidate | — |
+| [emee-ai/Unlimited-OCR-8bit](https://huggingface.co/emee-ai/Unlimited-OCR-8bit) | 2026-12-12 | text-recognition | candidate | — |
+| [aoiandroid/pp-ocrv6-onnx](https://huggingface.co/aoiandroid/pp-ocrv6-onnx) | 2026-12-12 | text-recognition | candidate | — |
+| [ahmadsy/arabic-ocr-nano](https://huggingface.co/ahmadsy/arabic-ocr-nano) | 2026-12-12 | text-recognition | candidate | — |
+| [Smiling17/qwen35-2b-ocr-v6soup-a07](https://huggingface.co/Smiling17/qwen35-2b-ocr-v6soup-a07) | 2026-12-11 | text-recognition | candidate | — |
+| [Ramkan7/DeepSeek-OCR-2-Indic](https://huggingface.co/Ramkan7/DeepSeek-OCR-2-Indic) | 2026-12-11 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-5-Autocorrect](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-5-Autocorrect) | 2026-12-11 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-5](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-5) | 2026-12-11 | handwriting-recognition, text-recognition | candidate | — |
+| [kgeorgii/Mistral-Small-4-Slavic-OCR-LoRA](https://huggingface.co/kgeorgii/Mistral-Small-4-Slavic-OCR-LoRA) | 2026-12-11 | text-recognition | candidate | — |
+| [empero-ai/Quark-150M-OCR-SFT](https://huggingface.co/empero-ai/Quark-150M-OCR-SFT) | 2026-12-11 | text-recognition | candidate | — |
+| [empero-ai/Quark-150M-OCR-RL](https://huggingface.co/empero-ai/Quark-150M-OCR-RL) | 2026-12-11 | text-recognition | candidate | — |
+| [artsaraiva/pp-ocrv6-zh-onnx](https://huggingface.co/artsaraiva/pp-ocrv6-zh-onnx) | 2026-12-11 | text-recognition | candidate | — |
+| [akdswordguy/intelligent-ocr-v5](https://huggingface.co/akdswordguy/intelligent-ocr-v5) | 2026-12-11 | handwriting-recognition, text-recognition | candidate | — |
 | [yyuchen/kha-white-ocr-bfmodel](https://huggingface.co/yyuchen/kha-white-ocr-bfmodel) | 2026-11-25 | text-recognition | candidate | — |
 | [softandsweet/paddlepaddle-pp-ocrv5-mobile-rngd-fxbx](https://huggingface.co/softandsweet/paddlepaddle-pp-ocrv5-mobile-rngd-fxbx) | 2026-11-25 | text-recognition | candidate | — |
 | [snowfluke/ppu-ocria-nano-models](https://huggingface.co/snowfluke/ppu-ocria-nano-models) | 2026-11-25 | text-recognition | candidate | — |

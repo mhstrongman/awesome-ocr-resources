@@ -1,0 +1,44 @@
+schema_version: 1
+id: code:github:Eternaldidelivere/Dofus-Bot-Helper-2026
+kind: code
+name: Eternaldidelivere/Dofus-Bot-Helper-2026
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-13'
+last_verified_at: '2026-12-13'
+summary: ⚔️ Dofus Bot 2026 - undetected bot for Windows 10/11. Multi-account orchestration, auto combat
+  with spell rotation, treasure hunt workflows, Zaap travel, bank management, CV detection, OCR support,
+  proxy support, web interface, humanized delays, break handler, auto update. Dofus 3 and Retro. Works
+  on all servers
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Eternaldidelivere/Dofus-Bot-Helper-2026
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Eternaldidelivere/Dofus-Bot-Helper-2026
+  discovered_via: github
+  discovered_at: '2026-12-13'
+  source_id: R_kgDOWOOC_w
+  source_metadata:
+    repository: Eternaldidelivere/Dofus-Bot-Helper-2026
+    stars: 10
+    language: C++
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Eternaldidelivere/Dofus-Bot-Helper-2026
+landmark: false
+programming_languages:
+- C++
+maintenance_status: active
