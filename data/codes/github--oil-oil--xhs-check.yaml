@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:oil-oil/xhs-check
+kind: code
+name: oil-oil/xhs-check
+released_at:
+  value: '2026-12-14'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu
+  (XHS) pre-publish audit skill
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/oil-oil/xhs-check
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/oil-oil/xhs-check
+  discovered_via: github
+  discovered_at: '2026-12-14'
+  source_id: R_kgDOWS9_6A
+  source_metadata:
+    repository: oil-oil/xhs-check
+    stars: 34
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: oil-oil/xhs-check
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

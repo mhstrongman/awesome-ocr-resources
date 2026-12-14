@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:Xicheng-Z/ok-sp
+kind: code
+name: Xicheng-Z/ok-sp
+released_at:
+  value: '2026-12-13'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: 基于 ok-script 的《白银之城》非官方纯视觉辅助工具。当前仅提供窗口绑定、截图预览与手动 OCR 测试。
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Xicheng-Z/ok-sp
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Xicheng-Z/ok-sp
+  discovered_via: github
+  discovered_at: '2026-12-14'
+  source_id: R_kgDOWR0r6w
+  source_metadata:
+    repository: Xicheng-Z/ok-sp
+    stars: 12
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Xicheng-Z/ok-sp
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:mraul22/linux-id-ocr-student-id-kit
+kind: code
+name: mraul22/linux-id-ocr-student-id-kit
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: Notes on Student ID Verification, built with Linux Python ID OCR. 1. Run `pip install -r requirements.txt`.
+  2. Start the document service on port 8082 and activate it. 3. Run `uvicorn main:app --port 8000`. FaceOnLive
+  face recognition and liveness on linux for student-id.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/mraul22/linux-id-ocr-student-id-kit
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/mraul22/linux-id-ocr-student-id-kit
+  discovered_via: github
+  discovered_at: '2026-12-14'
+  source_id: R_kgDOWO_NTA
+  source_metadata:
+    repository: mraul22/linux-id-ocr-student-id-kit
+    stars: 10
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: mraul22/linux-id-ocr-student-id-kit
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active
