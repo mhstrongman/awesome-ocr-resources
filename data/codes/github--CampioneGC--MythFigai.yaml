@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:CampioneGC/MythFigai
+kind: code
+name: CampioneGC/MythFigai
+released_at:
+  value: '2026-12-14'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: 图片转 Word / PPT 原生公式神器，理工科福音｜截图识别 + 可视化直接编辑 + 点击文档公式原位修改（Office 原生 OMML）
+tasks:
+- formula-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/CampioneGC/MythFigai
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/CampioneGC/MythFigai
+  discovered_via: github
+  discovered_at: '2026-12-14'
+  source_id: R_kgDOWS5WzQ
+  source_metadata:
+    repository: CampioneGC/MythFigai
+    stars: 51
+    language: TypeScript
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: CampioneGC/MythFigai
+landmark: false
+programming_languages:
+- TypeScript
+maintenance_status: active
