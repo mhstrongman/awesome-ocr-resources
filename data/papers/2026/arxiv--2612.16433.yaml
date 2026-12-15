@@ -1,0 +1,58 @@
+schema_version: 1
+id: paper:arxiv:2612.16433
+kind: paper
+name: Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-15'
+last_verified_at: '2026-12-15'
+summary: Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering
+  how a visual item looked once off screen, so their scores cannot tell when costly screenshots beat text.
+  A task tests pixel memory only when a visual item cannot be reopened and no text recorded at the time
+  suffices. Auditing 5,152 tasks across 14 benchmarks, we find that every visual item outside MemU-Bench
+  can be reopened, and frontier task-blind captions remove the pixel advantage from MemU-Bench's five
+  remaining candidates. Still, a published screenshot memory (DualMem) beats captions on the Android benchmark
+  AndroTMem; we trace this gain to trajectory context, as the source screens AndroTMem annotates add nothing
+  over nearby steps. By contrast, on our paired suite of unrecoverable drawn and photographed items, screenshots
+  far outscore optical character recognition (OCR) on visual items, in replay and for live agents in an
+  Android emulator, and DualMem's retrieved screenshots overtake captions. On screens of 12 products,
+  even frontier captions written to tell look-alikes apart, costing more tokens than the screenshot, trail
+  it by about 20 points, whether a frontier or an open model reads them. Testing pixel memory therefore
+  requires unrecoverable visual items revealed only off screen, on realistically dense screens, with paired
+  text items and OCR, caption and neighbour controls.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.16433
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.16433
+  discovered_via: arxiv
+  discovered_at: '2026-12-15'
+  source_id: '2612.16433'
+  source_metadata:
+    arxiv_id: '2612.16433'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Jiaxuan Luo
+- Xiangxi Shi
+- Yingxin Jia
+- Wenqi Zheng
+- Yuanyuan Tan
+- Fiona Gu
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.16433'
