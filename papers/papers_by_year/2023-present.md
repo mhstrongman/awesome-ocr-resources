@@ -137,6 +137,10 @@ Yunhao Wang, Binghong Wu, Zhenyu Huang, Jiacheng Shi, Shuo Huang, Tinghao Yu, Fe
 Zihan Huang, Junle Liu, Zhonghao Ye, Yuyi Zhang, Peirong Zhang, Hanlin Li, Yongxin Shi, Lianwen Jin
 \[document-parsing\]
 
+**DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding**
+Wenyu Ruan, Hao Yan, Yuyi Zhang, Xiaojin Zhang, Minghui Liao, Yuliang Liu, Wei Chen, Xiang Bai
+\[document-vqa\]\[document-parsing\]\[text-recognition\]
+
 **DocSkill: Skill-Integrated Agentic Reasoning for Multilingual Multi-Hop Document Question Answering**
 Jing Huang, Zhiya Tan, Changtao Miao, Shutao Gong, Yang Wang, Joey Tianyi Zhou, Jianshu Li, Ying Yan
 \[document-vqa\]
@@ -180,6 +184,10 @@ Xuanyu Meng, Jiashuo Sun, Jash Rajesh Parekh, Jiawei Han
 **Evaluating Cloud and Self-Hosted OCR Systems for Arabic, English, and French Documents: Bounding Box Detection, Text Recognition, and Mathematical Expression Recognition**
 Jumana Alsubhi, Ahmed Alhusayni, Abdulrahman Gharawi, Israa Hamdine, Khadija Alansari, Alshaymaa Allahim, Lamees Alhumaid, Ahmad Shabana
 \[formula-recognition\]\[text-recognition\]
+
+**Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy**
+Faith Sang, Mina Gabriel, Pei Wang
+\[formula-recognition\]
 
 **Evaluating Open-Weight LLMs for Turkish Domain Documents Under Retrieval and Hardware Constraints**
 Imtiaz Ul Hassan, Öykü Akbulut, Onur Kaya, Ardhendu Behera, Swagat Kumar, Peter Matthew, Yonghuai Liu
@@ -260,6 +268,10 @@ Brian Tang, Kang G. Shin
 **Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory**
 Qian Chen, Xianyin Zhang, Lifan Guo, Chi Zhang
 \[document-parsing\]\[text-recognition\]
+
+**HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?**
+Krishna Rani, Jennifer D'Souza
+\[text-recognition\]
 
 **Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**
 Wenxin Zhao, Jiachuan Wang, Xinyi Zhu, Jiake Ge, Haoyang Li, Yongqi Zhang, Shuangyin Li, Lei Chen
@@ -345,6 +357,10 @@ Jingping Zhu, Hongping Wang, Xiaoqi Li
 Chutong Meng, Alec J. Bateman, Antonios Anastasopoulos
 \[text-recognition\]
 
+**Modular OCR Using Web Scraping Data**
+Guy Gisfan, Eli O. David, Nathan S. Netanyahu
+\[text-recognition\]
+
 **MUDDLE: Measuring Understanding of Documents under Distractor and Length Effects**
 Jason Luo, Saibilila Abudukelimu, Judy Song, Andrew Feng, Shivank Garg, Vasu Sharma, Kevin Zhu
 \[document-vqa\]
@@ -380,6 +396,10 @@ Rui Tang, Wentao Yang, Peirong Zhang, Yongxin Shi, Shun Zhang, Huiguo He, Lianwe
 **Open Vocabulary Word Recognition From Transcribed Bangla Texts**
 Faias Satter, Sk. Md. Masudul Ahsan
 \[handwriting-recognition\]\[text-recognition\]
+
+**OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems**
+Xingsong Ye, Yongkun Du, Yuchen Su, Yanglin Huang, Zhixian Li, Cong Xu, Leyu Zhou, Conghan Yue, Zuxuan Wu, Yu-Gang Jiang, Zhineng Chen
+\[text-spotting\]\[text-detection\]\[text-recognition\]
 
 **P2TPO: Structure-Aligned Page-to-Token Credit Assignment for Full-Page Document Parsing**
 Yong Zu, Ninghua Yang, Zezhong Tan, Xinhong Ma, Ziqiang Dong, Yang Yang
@@ -420,6 +440,10 @@ Mohamed Guechaoui, Mohamed Diaa Zellagui, Souleyman Chaib, Sahraoui Dhelim
 **SAVIOR: Sample-efficient Adaptation of Vision-Language Models for OCR Representation**
 Akshata A Bhat, Sharath Naganna, Saiful Haq, Prashant Khatri, Krishna Chaitanya Reddy Tamataam, Neha Arun, Niyati Chhaya, Pushpak Bhattacharyya
 \[document-vqa\]\[text-recognition\]
+
+**Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter**
+Jiaxuan Luo, Xiangxi Shi, Yingxin Jia, Wenqi Zheng, Yuanyuan Tan, Fiona Gu
+\[text-recognition\]
 
 **SEAF: Selective Semantic Enrichment and Visual Evidence Fusion for Multimodal Sarcasm Detection**
 Faxian Wan, Xiaocui Yang, Yifan Cao, Shi Feng, Daling Wang, Yifei Zhang
@@ -548,6 +572,10 @@ Jun Zhang, Qiao Zhao, Cheng Cui, Jianying Qu, Zhongkai Sun, Jianwen Yang, Changd
 **Xiaomi-OCR-0 Technical Report**
 Xin Chen, Anan Du, Feng Feng, Pei Fu, Jian Luan, Longwei Xu, Shaojie Zhang, Hang Li, Heng Qu, Cheng Tan
 \[document-parsing\]\[text-recognition\]
+
+**YoDAN: Non-autoregressive Handwritten Paragraph Recognition with Line-level Queries**
+Denis Coquenet
+\[handwriting-recognition\]\[text-recognition\]
 
 ## 2024
 **An Empirical Study of Scaling Law for Scene Text Recognition**
