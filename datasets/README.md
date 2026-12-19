@@ -4,6 +4,323 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [marcorizzoml/document-ocr-image-text-v2](https://huggingface.co/datasets/marcorizzoml/document-ocr-image-text-v2) | 2026-12-18 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Image Text Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+This repository contains a preparation pipeline and a small metadata sample for Document OCR work with Image Text inputs. It does not claim to be a complete benchmark release; the loader documents how source data is normalized and validated.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+prepare.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small… See the full description on the dataset page: https://huggingface.co/datasets/marcorizzoml/document-ocr-image-text-v2. |
+| [Dnnguyen99/document-ocr-dataset](https://huggingface.co/datasets/Dnnguyen99/document-ocr-dataset) | 2026-12-18 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Sensor Fusion Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+This data card accompanies a lightweight Document OCR loader for Sensor Fusion metadata. It is meant for pipeline inspection, source adaptation, and reproducible split preparation.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+build_dataset.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small, human-readable records for checking the schema.… See the full description on the dataset page: https://huggingface.co/datasets/Dnnguyen99/document-ocr-dataset. |
+| [davanstrien/britannica-1st-3rd-ocr-1771-1797](https://huggingface.co/datasets/davanstrien/britannica-1st-3rd-ocr-1771-1797) | 2026-12-18 | text-recognition | candidate | 
+	
+		
+	
+	
+		Encyclopædia Britannica — 1st (1771) & 3rd (1797) Editions OCR
+	
+
+Complete full-text and layout-grounded OCR of the 1st Edition (1771, 3 volumes, 2,724 pages) and 3rd Edition (1797, 18 volumes, 15,820 pages) of the Encyclopædia Britannica (18,544 pages, National Library of Scotland public-domain scans mirrored in biglam/britannica).
+Produced on Hugging Face Jobs with uv-scripts/ocr/paddleocr-vl-1.8-saturate.py (PaddlePaddle/PaddleOCR-VL-1.8 + PaddlePaddle/PP-DocLayoutV4 on… See the full description on the dataset page: https://huggingface.co/datasets/davanstrien/britannica-1st-3rd-ocr-1771-1797. |
+| [alvin-yamad/dissertation-document-ocr](https://huggingface.co/datasets/alvin-yamad/dissertation-document-ocr) | 2026-12-18 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Audio Video Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+This repository contains a preparation pipeline and a small metadata sample for Document OCR work with Audio Video inputs. It does not claim to be a complete benchmark release; the loader documents how source data is normalized and validated.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+clean.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small… See the full description on the dataset page: https://huggingface.co/datasets/alvin-yamad/dissertation-document-ocr. |
+| [V4ldeLund/Faroese-Modern-Print-OCR](https://huggingface.co/datasets/V4ldeLund/Faroese-Modern-Print-OCR) | 2026-12-17 | text-recognition | candidate | 
+	
+		
+	
+	
+		Faroese Modern Print OCR
+	
+
+The test set pairs 24 full-page images with Faroese transcriptions. It covers three body pages from each of eight articles in Fróðskaparrit, volumes 71 (2025) and 72 (2026).
+Each row has a page ID (id), a 300 dpi page image (image) and its transcription (text). For example, frit-901-p98 is printed page 98 of article 901. Transcriptions include the running header, body text and page number.
+from datasets import load_dataset
+
+pages =… See the full description on the dataset page: https://huggingface.co/datasets/V4ldeLund/Faroese-Modern-Print-OCR. |
+| [V4ldeLund/Faroese-Historical-Print-OCR](https://huggingface.co/datasets/V4ldeLund/Faroese-Historical-Print-OCR) | 2026-12-17 | text-recognition | candidate | 
+	
+		
+	
+	
+		Faroese Historical Print OCR
+	
+
+The test set pairs 23 full-page scans with Faroese transcriptions. It covers 19 pages of Dúgvan (1941) and four pages of Várskot (1904).
+Each row has a page ID (id), a scan (image) and its transcription (text). The text follows the printed spelling, including headings, page numbers and line-end hyphens. Read the left column first on pages with two columns.
+from datasets import load_dataset
+
+pages =… See the full description on the dataset page: https://huggingface.co/datasets/V4ldeLund/Faroese-Historical-Print-OCR. |
+| [docling-project/doclang-synth-ocr](https://huggingface.co/datasets/docling-project/doclang-synth-ocr) | 2026-12-17 | text-recognition | candidate | 
+	
+		
+	
+	
+		SYNTH-OCR (DocLang)
+	
+
+This conversion of PleIAs/SYNTH-OCR
+contains 104,973 pages in the original train split.
+Each row contains a DocLang 0.12 document in dclg, its original page
+image as a Hugging Face Image in image, and the source metadata and
+annotation columns, including page_id. Locations are normalized to a
+512 × 512 grid using the source image dimensions. Text regions store geometry
+at block level, with a quad fitted to their source lines when possible. Matched
+headings… See the full description on the dataset page: https://huggingface.co/datasets/docling-project/doclang-synth-ocr. |
+| [Spbcruz99/document-ocr-audio-video-mini](https://huggingface.co/datasets/Spbcruz99/document-ocr-audio-video-mini) | 2026-12-16 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Audio Video Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+This data card accompanies a lightweight Document OCR loader for Audio Video metadata. It is meant for pipeline inspection, source adaptation, and reproducible split preparation.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+preprocess.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small, human-readable records for checking the schema.
+README.md —… See the full description on the dataset page: https://huggingface.co/datasets/Spbcruz99/document-ocr-audio-video-mini. |
+| [knowledge-education-research-datasets/Korean-University-and-Campus-Document-Understanding-Dataset](https://huggingface.co/datasets/knowledge-education-research-datasets/Korean-University-and-Campus-Document-Understanding-Dataset) | 2026-12-16 | document-parsing | candidate | 
+	
+		
+	
+	
+		Korean University and Campus Document Understanding Dataset
+	
+
+This dataset covers Korean university and campus documents, including course notices, registration instructions, scholarship announcements, dormitory rules, exam schedules, and club recruitment materials. It contains 4862 records and has a file size of 0.41 GB, with JSON entries pairing source documents and questions with structured answers and evidence-based explanations. It supports training and evaluation for campus… See the full description on the dataset page: https://huggingface.co/datasets/knowledge-education-research-datasets/Korean-University-and-Campus-Document-Understanding-Dataset. |
+| [knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset](https://huggingface.co/datasets/knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset) | 2026-12-16 | document-vqa, document-parsing | candidate | 
+	
+		
+	
+	
+		German University Web Document Understanding and QA Dataset
+	
+
+This dataset contains German university webpage text covering course descriptions, application guidance, examination regulations, and international student guides, paired with tasks for eligibility assessment, deadline extraction, procedural explanation, and document question answering. It comprises 5,818 records and has a file size of 0.25 GB. Focused on academic German reading scenarios common among advanced learners… See the full description on the dataset page: https://huggingface.co/datasets/knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset. |
+| [BDRC/tibetan-ocr-synthetic-v6](https://huggingface.co/datasets/BDRC/tibetan-ocr-synthetic-v6) | 2026-12-16 | text-recognition | candidate | 
+	
+		
+	
+	
+		Tibetan OCR synthetic pages, version 6 (BECSynthetic_06)
+	
+
+39,889 synthetic Tibetan page images with page-level transcriptions, created by the Buddhist Digital
+Resource Center (BDRC) for the BDRC Etext Corpus project. Text comes from the
+OpenPecha BoCorpus; fonts and rendering code are in
+the OpenPecha Tibetan Fonts repository. Version 5 is
+BDRC/tibetan-ocr-synthetic.
+Licence: CC0 1.0.
+
+	
+		
+	
+	
+		Splits
+	
+
+Splits are by font: each of the 165 fonts appears in only one split.… See the full description on the dataset page: https://huggingface.co/datasets/BDRC/tibetan-ocr-synthetic-v6. |
+| [Mavigal/rag3-ocr-data](https://huggingface.co/datasets/Mavigal/rag3-ocr-data) | 2026-12-15 | text-recognition | candidate | — |
+| [emgena/ocr_table_cell_reading_order_sort_guard_teaser](https://huggingface.co/datasets/emgena/ocr_table_cell_reading_order_sort_guard_teaser) | 2026-12-15 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCR Document Table-Cell Reading-Order Guard MCP (Open-Core Community Teaser)
+	
+
+
+Dual-Licensing Notice: This free Hugging Face teaser (server_free.py, max 5 scans, & 50-sample train.parquet) is licensed under CC-BY-NC-4.0 (non-commercial research & local evaluation only).
+Commercial use, CI/CD SARIF integration (--scan --sarif --fail-on-critical), and the full 500-sample AST-mutated corpus + 30-incident knowledge_base.json require a commercial license.
+
+👉 Upgrade to Pro (20% Off… See the full description on the dataset page: https://huggingface.co/datasets/emgena/ocr_table_cell_reading_order_sort_guard_teaser. |
+| [Asmadiya100/surya-ocr-2-ocr-paragraphs-sft](https://huggingface.co/datasets/Asmadiya100/surya-ocr-2-ocr-paragraphs-sft) | 2026-12-15 | text-recognition | candidate | — |
+| [Asmadiya100/surya-ocr-2-ocr-paragraphs-rlhf](https://huggingface.co/datasets/Asmadiya100/surya-ocr-2-ocr-paragraphs-rlhf) | 2026-12-15 | text-recognition | candidate | — |
+| [sttBalan/tamil_synthetic_ocr](https://huggingface.co/datasets/sttBalan/tamil_synthetic_ocr) | 2026-12-14 | text-recognition | candidate | 
+	
+		
+	
+	
+		Tamil Text Image Dataset
+	
+
+This dataset contains images of Tamil text generated from 6 different fonts:
+
+Hind_Madurai
+Noto_Serif_Tamil
+Kavivanar
+Noto_Sans_Tamil
+Pavanam
+Anek_Tamil
+
+
+	
+		
+	
+	
+		Dataset Description
+	
+
+The dataset consists of images of Tamil text, with each image containing a single line of Tamil text. The text is derived from Opus OpenSubtitles. The images were generated using a variety of popular Tamil fonts to enhance diversity for tasks like OCR.
+Paper:… See the full description on the dataset page: https://huggingface.co/datasets/sttBalan/tamil_synthetic_ocr. |
+| [duc130406cp/fin-ocrfix-data](https://huggingface.co/datasets/duc130406cp/fin-ocrfix-data) | 2026-12-14 | text-recognition | candidate | 
+	
+		
+	
+	
+		fin-ocrfix data
+	
+
+Dữ liệu của dự án fin-ocrfix: hậu xử lý lỗi OCR cho báo cáo tài chính tiếng Việt và tiếng Anh. Thư mục data/ giữ đúng bố cục của repo, evaluation/ chứa dự đoán của lượt đánh giá chính thức.
+
+	
+		
+Cấu hình
+Tập
+Số dòng
+Nội dung
+
+
+		
+ocr_train
+train, valtrain
+207.066, 34.419
+Cặp (dòng OCR, dòng gốc) để huấn luyện
+
+
+ocr_eval
+validation, test, test_extra
+1.200, 3.000, 2.100
+Tập đánh giá sửa lỗi OCR, nhiễu nặng và nhẹ; test_extra là báo cáo của các công ty khác, bổ… See the full description on the dataset page: https://huggingface.co/datasets/duc130406cp/fin-ocrfix-data. |
+| [nepalgetonline/nepali-ocr-bills-40](https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40) | 2026-12-13 | text-recognition | candidate | 
+	
+		
+	
+	
+		Nepali OCR Bills & Documents 40 (nepalgetonline/nepali-ocr-bills-40)
+	
+
+Apache-2.0 · 40 Synthetic Nepali Document Pages · Markdown + IRD VAT JSON Ground Truth · Built in Pokhara by Nepal Get Online Pvt. Ltd.
+nepali-ocr-bills-40 is the exact 40-page synthetic evaluation split used to benchmark Devanagari + bilingual Nepali document OCR and structured IRD VAT receipt extraction across four everyday Nepal business document types:
+
+	
+		
+Document Type
+Pages
+Ground Truth Included… See the full description on the dataset page: https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40. |
+| [Lucasgitguy-co/Ultimate-OCR-6-Synthetic](https://huggingface.co/datasets/Lucasgitguy-co/Ultimate-OCR-6-Synthetic) | 2026-12-13 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Ultimate-OCR-6 Synthetic
+	
+
+This collection contains 2,084 original rendered images with literal and spelling-corrected text. It covers Dutch, English, mixed sentences, arithmetic, invoices, symbols, crossed words and simulated noise. All names, examples and numbers were generated from templates. There are no photographs or personal corrections. Use it for OCR pipeline checks and spelling experiments. Scores on these images cannot establish accuracy on real handwriting.… See the full description on the dataset page: https://huggingface.co/datasets/Lucasgitguy-co/Ultimate-OCR-6-Synthetic. |
+| [foliokestrel/haarlem-1675-newspaper-ocr](https://huggingface.co/datasets/foliokestrel/haarlem-1675-newspaper-ocr) | 2026-12-13 | text-recognition | candidate | 
+	
+		
+	
+	
+		Haarlem newspaper OCR, 1675
+	
+
+Search or compare two machine readings of 50,187 lines from the Oprechte Haerlemsche courant. The corpus covers all 147 issues and 298 physical pages listed for this title and year in the KB open newspaper archive. Each line links to its source page. For a search box, month filter and offline copy, open the Haarlem edition.
+To check a search result against the print, open the October line containing versch. Choose Show printed line to inspect its… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1675-newspaper-ocr. |
 | [P-mod-open v0](https://huggingface.co/datasets/HeOCR/p-mod-open-v0) | 2026-11-24 | text-recognition | candidate | Benchmark for modern unpointed Hebrew OCR with 31 pages and 65 images. [Zenodo DOI](https://doi.org/10.5281/zenodo.24505278) · [Leaderboard](https://huggingface.co/spaces/HeOCR/hebrew-ocr-leaderboard) · [heocr-bench](https://github.com/HeOCR/heocr-bench). |
 | [vinhpx/mixed-ocr](https://huggingface.co/datasets/vinhpx/mixed-ocr) | 2026-11-23 | text-recognition | candidate | — |
 | [siba4442/odia-ocr-benchmark-50](https://huggingface.co/datasets/siba4442/odia-ocr-benchmark-50) | 2026-11-23 | text-recognition | candidate | 
