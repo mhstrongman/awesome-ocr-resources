@@ -293,6 +293,10 @@ Alejandro Barón García, Feng Wang, Emilia Garcia Casademont, Han Xiao
 Tasmiad Hasan, Arafat Zaman Ratul, Sarker Sadman Saalim, S. M. Shah Nawaz Hossain, Khan Raiyan Ibne Reza, Sumaiya Tabassum Nimi
 \[document-vqa\]\[handwriting-recognition\]\[text-recognition\]
 
+**Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers**
+Sam Isac Aegerter, Lorenz K. Müller, Jiawei Zhuang, Lukas Cavigelli
+\[document-vqa\]
+
 **KoViDoRe: Korean Visual Document Retrieval**
 Yongbin Choi, Yongwoo Song, Mujeen Sung
 \[document-parsing\]
@@ -300,6 +304,10 @@ Yongbin Choi, Yongwoo Song, Mujeen Sung
 **KV-Repurpose: A Testbed for Evaluating Non-Prefix KV-Cache Reuse**
 Taiga Ikeda, Daisuke Miyashita, Jun Deguchi
 \[document-vqa\]
+
+**Label-Free Adaptation of Indic Printed OCR**
+Akash Manna, Radha Krishna Deshpande, Ajoy Mondal, C. V. Jawahar
+\[text-recognition\]
 
 **LayoutMamba: Efficient Document Layout Analysis with Hybrid Mamba-Transformer Networks**
 Kehua Chen, Mingyi Chen
@@ -343,6 +351,10 @@ Jingping Zhu, Hongping Wang, Xiaoqi Li
 
 **Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**
 Chutong Meng, Alec J. Bateman, Antonios Anastasopoulos
+\[text-recognition\]
+
+**Modular OCR Using Web Scraping Data**
+Guy Gisfan, Eli O. David, Nathan S. Netanyahu
 \[text-recognition\]
 
 **MUDDLE: Measuring Understanding of Documents under Distractor and Length Effects**
@@ -548,6 +560,10 @@ Jun Zhang, Qiao Zhao, Cheng Cui, Jianying Qu, Zhongkai Sun, Jianwen Yang, Changd
 **Xiaomi-OCR-0 Technical Report**
 Xin Chen, Anan Du, Feng Feng, Pei Fu, Jian Luan, Longwei Xu, Shaojie Zhang, Hang Li, Heng Qu, Cheng Tan
 \[document-parsing\]\[text-recognition\]
+
+**YoDAN: Non-autoregressive Handwritten Paragraph Recognition with Line-level Queries**
+Denis Coquenet
+\[handwriting-recognition\]\[text-recognition\]
 
 ## 2024
 **An Empirical Study of Scaling Law for Scene Text Recognition**
