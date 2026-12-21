@@ -89,6 +89,10 @@ Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
 
+**DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling**
+Wentao Yang, Yongxin Shi, Rui Tang, Peirong Zhang, Shihang Wu, Huiguo He, Zheng Huang, Dezhi Peng, Minghui Liao, Lianwen Jin
+\[document-parsing\]\[text-recognition\]
+
 **Dataset Distillation for Handwritten Text Recognition: An Empirical Study**
 Félix Fuentes-Hurtado, Aric Ayllón, Juan C. Alfaro
 \[handwriting-recognition\]\[text-recognition\]
@@ -293,6 +297,10 @@ Alejandro Barón García, Feng Wang, Emilia Garcia Casademont, Han Xiao
 Tasmiad Hasan, Arafat Zaman Ratul, Sarker Sadman Saalim, S. M. Shah Nawaz Hossain, Khan Raiyan Ibne Reza, Sumaiya Tabassum Nimi
 \[document-vqa\]\[handwriting-recognition\]\[text-recognition\]
 
+**Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers**
+Sam Isac Aegerter, Lorenz K. Müller, Jiawei Zhuang, Lukas Cavigelli
+\[document-vqa\]
+
 **KoViDoRe: Korean Visual Document Retrieval**
 Yongbin Choi, Yongwoo Song, Mujeen Sung
 \[document-parsing\]
@@ -300,6 +308,10 @@ Yongbin Choi, Yongwoo Song, Mujeen Sung
 **KV-Repurpose: A Testbed for Evaluating Non-Prefix KV-Cache Reuse**
 Taiga Ikeda, Daisuke Miyashita, Jun Deguchi
 \[document-vqa\]
+
+**Label-Free Adaptation of Indic Printed OCR**
+Akash Manna, Radha Krishna Deshpande, Ajoy Mondal, C. V. Jawahar
+\[text-recognition\]
 
 **LayoutMamba: Efficient Document Layout Analysis with Hybrid Mamba-Transformer Networks**
 Kehua Chen, Mingyi Chen
@@ -343,6 +355,10 @@ Jingping Zhu, Hongping Wang, Xiaoqi Li
 
 **Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**
 Chutong Meng, Alec J. Bateman, Antonios Anastasopoulos
+\[text-recognition\]
+
+**Modular OCR Using Web Scraping Data**
+Guy Gisfan, Eli O. David, Nathan S. Netanyahu
 \[text-recognition\]
 
 **MUDDLE: Measuring Understanding of Documents under Distractor and Length Effects**
