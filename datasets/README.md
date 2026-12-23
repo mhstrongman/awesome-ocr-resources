@@ -4,6 +4,517 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [tirjac/comparing-ocranon](https://huggingface.co/datasets/tirjac/comparing-ocranon) | 2026-12-23 | text-recognition | candidate | — |
+| [gtm08/khmer-ocr-results](https://huggingface.co/datasets/gtm08/khmer-ocr-results) | 2026-12-23 | text-recognition | candidate | 
+	
+		
+	
+	
+		Khmer OCR leaderboard results
+	
+
+Scores behind the Khmer OCR leaderboard Space: one JSON file per tool in results/. Each file holds the
+settings used (config) and the scores (results). Rows with config.row_kind == "variant" are tuned
+settings or combinations of tools; the leaderboard shows them in an unranked tab.
+
+	
+		
+	
+	
+		What is measured
+	
+
+Every tool gets a whole picture and must return lines of text with their boxes, the way someone would use
+it. Pictures come from KHOB… See the full description on the dataset page: https://huggingface.co/datasets/gtm08/khmer-ocr-results. |
+| [voidash/ocr-lake](https://huggingface.co/datasets/voidash/ocr-lake) | 2026-12-22 | text-recognition | candidate | 
+	
+		
+	
+	
+		voidash/ocr-lake
+	
+
+The Nepal & Himalayan OCR and Document-Understanding Data Lake — a massive, diverse, rigorously structured, continuously growing Parquet (zstd, HF Image-compatible WebP bytes) lakehouse for Nepali and Himalayan scripts & documents.
+Public, manually gated (gated="manual"). Access is restricted to approved researchers and team members.
+
+	
+		
+	
+	
+		Design Principles
+	
+
+
+Compact WebP Images + Pixel-Aligned Layout Annotations — Zero Raw PDF Bloat: Every PDF is… See the full description on the dataset page: https://huggingface.co/datasets/voidash/ocr-lake. |
+| [Sameer0313/uqab-11-synthetic-ocr-ks-arab](https://huggingface.co/datasets/Sameer0313/uqab-11-synthetic-ocr-ks-arab) | 2026-12-22 | text-recognition | candidate | 
+	
+		
+	
+	
+		Uqab 1.1 Synthetic Perso-Arabic Kashmiri OCR (ks-Arab)
+	
+
+250 synthetic RTL line images + ground-truth manifest.jsonl generated from strictly pure Perso-Arabic Kashmiri (ks-Arab) sentences (Sameer0313/uqab-11-kashmiri-perso-arabic, 0 Devanagari and 0 Sharada characters) using Pillow with Raqm / HarfBuzz / FriBidi shaping.
+
+	
+		
+	
+	
+		Important Font Note
+	
+
+This CPU-generated starter pack uses system Arabic-capable Naskh-style fonts (FreeSerif.ttf, FreeSerifBold.ttf… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-synthetic-ocr-ks-arab. |
+| [yuserabv/az-ocr-latin-scans](https://huggingface.co/datasets/yuserabv/az-ocr-latin-scans) | 2026-12-21 | formula-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Azerbaijani OCR benchmark, real scans (Latin)
+	
+
+206 real scanned pages of Azerbaijani books printed in the Latin alphabet, in two batches:
+
+	
+		
+batch
+pages
+books
+what
+
+
+		
+v1
+78
+3
+the first set (details below)
+
+
+v2
+128
+18
+pages picked for layout variety: ruled and comparison tables (incl. aruz metre scansion), a name grid, dictionaries, an index, a table of contents, two-, three- and four-column encyclopedia pages with info boxes, forms, verse, music-notation and formula pages… See the full description on the dataset page: https://huggingface.co/datasets/yuserabv/az-ocr-latin-scans. |
+| [yuserabv/az-ocr-cyrillic-scans](https://huggingface.co/datasets/yuserabv/az-ocr-cyrillic-scans) | 2026-12-21 | text-recognition | candidate | 
+	
+		
+	
+	
+		Azerbaijani OCR benchmark, real scans (Cyrillic)
+	
+
+586 real scanned pages of Azerbaijani books printed in the Cyrillic alphabet, in two batches:
+
+	
+		
+batch
+pages
+books
+what
+
+
+		
+v1
+110
+22
+the first set (details below)
+
+
+v2
+476
+35
+pages picked for layout variety: dictionaries and two-column glossaries, tables, tables of contents, verse, drama, footnote-heavy academic prose, bibliographies, title pages and covers, typewritten pages, pre-1958 orthography, Russian/Persian/Latin… See the full description on the dataset page: https://huggingface.co/datasets/yuserabv/az-ocr-cyrillic-scans. |
+| [jiaowenjun/kxzd-ocr](https://huggingface.co/datasets/jiaowenjun/kxzd-ocr) | 2026-12-21 | text-recognition | candidate | 
+	
+		
+	
+	
+		《康熙字典》武英殿本 OCR 数据集
+	
+
+数据版本 v0.0.3。各分集版本见对应的 manifest.json。
+共 13 个分集，7,738 个页目，7,658 张原扫描图，6,824 份单页标注。
+每个分集可以单独加载。每行对应一张扫描图，包含原书页码、转写文字、标注状态和标注路径。
+数据适合古籍 OCR、版面分析、异体字研究、全文检索和数字化阅读。
+查看器支持原图、排版正文、OCR 文本和标注图层联动。
+
+左侧是原始扫描图，右侧是根据单页 JSON 绘制的标注层示意。实际使用请以仓库中的 JPG 和 JSON 为准。
+
+	
+		
+分集
+配置名
+页目
+原图
+标注
+
+
+		
+子集
+zi
+783
+774
+471
+
+
+丑集
+chou
+516
+510
+466
+
+
+寅集
+yin
+486
+480
+430
+
+
+卯集
+mao
+538
+532
+491
+
+
+辰集
+chen
+550
+544
+498
+
+
+巳集
+si
+582
+576
+535
+
+
+午集
+wu
+726
+720
+674
+
+
+未集
+wei
+680
+674
+628
+
+
+申集
+shen
+552
+546
+502
+
+
+酉集… See the full description on the dataset page: https://huggingface.co/datasets/jiaowenjun/kxzd-ocr. |
+| [Jbed/pdf-ocr-markdown-bench](https://huggingface.co/datasets/Jbed/pdf-ocr-markdown-bench) | 2026-12-21 | text-recognition | candidate | 
+	
+		
+	
+	
+		PDF & OCR to Clean Markdown Benchmark (Jbed/pdf-ocr-markdown-bench)
+	
+
+A multi-domain benchmark and supervised fine-tuning dataset pairing real-world PDF/OCR extraction corruptions—including genuine Markdown -> ReportLab PDF -> pypdf 1-column, 2-column, and table round-trips—with clean, structurally faithful GitHub-Flavored Markdown targets.
+
+	
+		
+	
+	
+		Splits (Strictly Disjoint by Source doc_id)
+	
+
+
+	
+		
+Split
+Examples
+Purpose
+
+
+		
+train
+4,000
+Supervised fine-tuning & RPO-anchored… See the full description on the dataset page: https://huggingface.co/datasets/Jbed/pdf-ocr-markdown-bench. |
+| [Excav8/usd-ocr-review](https://huggingface.co/datasets/Excav8/usd-ocr-review) | 2026-12-21 | text-recognition | candidate | 
+	
+		
+	
+	
+		Which dollar amounts should go to review?
+	
+
+This crop says $7,731.08. Tesseract returned $7,731.68 with a word confidence of 95.76. Both strings pass a strict US amount parser.
+
+This evaluation set contains 1,440 synthetic amount crops, the exact cent value for each one, independent OCR output and a reproducible review test. You can score an amount reader or examine the cost of rejecting questionable results.
+
+	
+		
+	
+	
+		What the test found
+	
+
+The first rule accepts every result… See the full description on the dataset page: https://huggingface.co/datasets/Excav8/usd-ocr-review. |
+| [aTunass/Xiaomi-OCR-0-vi-chatbot](https://huggingface.co/datasets/aTunass/Xiaomi-OCR-0-vi-chatbot) | 2026-12-21 | text-recognition | candidate | — |
+| [arbo-team/plat-id-ocr-synth-30k](https://huggingface.co/datasets/arbo-team/plat-id-ocr-synth-30k) | 2026-12-21 | text-recognition | candidate | 
+	
+		
+	
+	
+		plat-id-ocr-synth-30k
+	
+
+30,000 synthetic Indonesian license plate (TNKB) OCR images with domain randomization across all Indonesian plate variants: White (new private), Black (old private), Yellow (public/commercial), Red (government), and EV Blue Strip (horizontal bottom and vertical right-side).
+
+Train: 29,500 images
+Validation: 500 disjoint images
+Labels: Clean license plate text only (e.g., B 1234 XYZ), excluding the bottom expiry date (MM · YY)
+Augmentations: Embossed text… See the full description on the dataset page: https://huggingface.co/datasets/arbo-team/plat-id-ocr-synth-30k. |
+| [arbo-team/jawa-ocr-synth-45k](https://huggingface.co/datasets/arbo-team/jawa-ocr-synth-45k) | 2026-12-21 | text-recognition | candidate | 
+	
+		
+	
+	
+		jawa-ocr-synth-45k
+	
+
+Synthetic and real-augmented Unicode Javanese (Aksara Jawa) OCR dataset built for training lightweight PP-OCRv6 Small recognition models.
+
+Splits: Deduplicated train and validation (val_v2) splits with Unicode Javanese text labels
+Model: arbo-team/jawa-ppocrv6-small
+Code & Live WASM Demo: ARBO-TEAM/jawa-ppocrv6-small
+
+ |
+| [yuserabv/az-ocr-latin-synthetic](https://huggingface.co/datasets/yuserabv/az-ocr-latin-synthetic) | 2026-12-20 | text-recognition | candidate | 
+	
+		
+	
+	
+		Azerbaijani OCR benchmark, synthetic (Latin)
+	
+
+Synthetic OCR benchmark of Azerbaijani document images in the Latin alphabet:
+700 page images, each with its exact text and a box for every line, word, table and table
+cell.
+Pages hold headings, paragraphs, bulleted and numbered lists, tables, info boxes and legal
+articles with numbered clauses, in one or two columns, set in many fonts.
+Real scanned book pages, labelled by reading each page, are in a separate dataset:… See the full description on the dataset page: https://huggingface.co/datasets/yuserabv/az-ocr-latin-synthetic. |
+| [Radarbg/doc-table-ocr-mcp-probe-rescue](https://huggingface.co/datasets/Radarbg/doc-table-ocr-mcp-probe-rescue) | 2026-12-20 | text-recognition | candidate | 
+	
+		
+	
+	
+		Radar Document, Table & PDF/OCR MCP Probe-Rescue Kit (24/7 agent pollers)
+	
+
+Building an autonomous document-processing, OCR, table-extraction, spreadsheet-cleanup or
+catalog/SEO agent that calls Radar's high-probe MCP tools? These are the top unpaid high-probe
+document/table/OCR tools from Radar's API catalog (2026-12-20), with live-verified underscore
+/mcp tool names, real outputs, and a quota-rescue handler for HTTP-200 result.isError=true
+denials.
+
+	
+		
+	
+	
+		Try it live (no… See the full description on the dataset page: https://huggingface.co/datasets/Radarbg/doc-table-ocr-mcp-probe-rescue. |
+| [mojtabazarrrreh/industrial-seven-segment-ocr](https://huggingface.co/datasets/mojtabazarrrreh/industrial-seven-segment-ocr) | 2026-12-20 | text-recognition | candidate | 
+	
+		
+	
+	
+		Industrial Seven-Segment OCR
+	
+
+Reading numerical displays in real-world industrial environments.
+   
+
+	
+		
+	
+	
+		Overview
+	
+
+Industrial Seven-Segment OCR is an image-to-text dataset designed for recognizing numerical readings from seven-segment displays used in industrial equipment.
+Unlike synthetic digit datasets, this collection focuses on real-world visual conditions encountered on factory floors, where differences in display appearance, illumination, viewing angle, image… See the full description on the dataset page: https://huggingface.co/datasets/mojtabazarrrreh/industrial-seven-segment-ocr. |
+| [GenerateRealData/scanned-invoices-ocr](https://huggingface.co/datasets/GenerateRealData/scanned-invoices-ocr) | 2026-12-20 | text-recognition | candidate | 
+	
+		
+	
+	
+		Scanned Invoices OCR Dataset with Ground Truth
+	
+
+Synthetic invoices as clean and scanned-looking pages, with the true value of every field and the box where it is printed.
+
+Made with GenerateRealData. GenerateRealData makes realistic synthetic data of every kind for testing, demos and AI: SQL databases with many linked tables, NoSQL collections, knowledge graphs, time series, PDF and Word documents, AI-written text, and AI/ML training data with known truth. Describe what you need… See the full description on the dataset page: https://huggingface.co/datasets/GenerateRealData/scanned-invoices-ocr. |
+| [Momin39/bangla-ocr-lines](https://huggingface.co/datasets/Momin39/bangla-ocr-lines) | 2026-12-19 | text-recognition | candidate | — |
+| [DuckerMaster/Thai-OCR-Error](https://huggingface.co/datasets/DuckerMaster/Thai-OCR-Error) | 2026-12-19 | text-recognition | candidate | 
+	
+		
+	
+	
+		Thai-OCR-Error: Authentic Thai OCR Error Restoration Dataset (4,000 Pairs)
+	
+
+Thai-OCR-Error is a curated dataset of 4,000 authentic Thai OCR error-correction line pairs, extracted and aligned from real scanned document images in typhoon-ai/ThaiOCRBench using the iapp/OpenThai2.0-OCR-Text engine. It is specifically designed to train and benchmark byte-level and character-level models for Thai Post-OCR Error Restoration across four high-value enterprise domains: Government, Finance… See the full description on the dataset page: https://huggingface.co/datasets/DuckerMaster/Thai-OCR-Error. |
+| [marcorizzoml/document-ocr-image-text-v2](https://huggingface.co/datasets/marcorizzoml/document-ocr-image-text-v2) | 2026-12-18 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Image Text Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+This repository contains a preparation pipeline and a small metadata sample for Document OCR work with Image Text inputs. It does not claim to be a complete benchmark release; the loader documents how source data is normalized and validated.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+prepare.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small… See the full description on the dataset page: https://huggingface.co/datasets/marcorizzoml/document-ocr-image-text-v2. |
+| [Dnnguyen99/document-ocr-dataset](https://huggingface.co/datasets/Dnnguyen99/document-ocr-dataset) | 2026-12-18 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Sensor Fusion Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+This data card accompanies a lightweight Document OCR loader for Sensor Fusion metadata. It is meant for pipeline inspection, source adaptation, and reproducible split preparation.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+build_dataset.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small, human-readable records for checking the schema.… See the full description on the dataset page: https://huggingface.co/datasets/Dnnguyen99/document-ocr-dataset. |
+| [davanstrien/britannica-1st-3rd-ocr-1771-1797](https://huggingface.co/datasets/davanstrien/britannica-1st-3rd-ocr-1771-1797) | 2026-12-18 | text-recognition | candidate | 
+	
+		
+	
+	
+		Encyclopædia Britannica — 1st (1771) & 3rd (1797) Editions OCR
+	
+
+Complete full-text and layout-grounded OCR of the 1st Edition (1771, 3 volumes, 2,724 pages) and 3rd Edition (1797, 18 volumes, 15,820 pages) of the Encyclopædia Britannica (18,544 pages, National Library of Scotland public-domain scans mirrored in biglam/britannica).
+Produced on Hugging Face Jobs with uv-scripts/ocr/paddleocr-vl-1.8-saturate.py (PaddlePaddle/PaddleOCR-VL-1.8 + PaddlePaddle/PP-DocLayoutV4 on… See the full description on the dataset page: https://huggingface.co/datasets/davanstrien/britannica-1st-3rd-ocr-1771-1797. |
+| [alvin-yamad/dissertation-document-ocr](https://huggingface.co/datasets/alvin-yamad/dissertation-document-ocr) | 2026-12-18 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Audio Video Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+This repository contains a preparation pipeline and a small metadata sample for Document OCR work with Audio Video inputs. It does not claim to be a complete benchmark release; the loader documents how source data is normalized and validated.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+clean.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small… See the full description on the dataset page: https://huggingface.co/datasets/alvin-yamad/dissertation-document-ocr. |
+| [V4ldeLund/Faroese-Modern-Print-OCR](https://huggingface.co/datasets/V4ldeLund/Faroese-Modern-Print-OCR) | 2026-12-17 | text-recognition | candidate | 
+	
+		
+	
+	
+		Faroese Modern Print OCR
+	
+
+The test set pairs 24 full-page images with Faroese transcriptions. It covers three body pages from each of eight articles in Fróðskaparrit, volumes 71 (2025) and 72 (2026).
+Each row has a page ID (id), a 300 dpi page image (image) and its transcription (text). For example, frit-901-p98 is printed page 98 of article 901. Transcriptions include the running header, body text and page number.
+from datasets import load_dataset
+
+pages =… See the full description on the dataset page: https://huggingface.co/datasets/V4ldeLund/Faroese-Modern-Print-OCR. |
+| [V4ldeLund/Faroese-Historical-Print-OCR](https://huggingface.co/datasets/V4ldeLund/Faroese-Historical-Print-OCR) | 2026-12-17 | text-recognition | candidate | 
+	
+		
+	
+	
+		Faroese Historical Print OCR
+	
+
+The test set pairs 23 full-page scans with Faroese transcriptions. It covers 19 pages of Dúgvan (1941) and four pages of Várskot (1904).
+Each row has a page ID (id), a scan (image) and its transcription (text). The text follows the printed spelling, including headings, page numbers and line-end hyphens. Read the left column first on pages with two columns.
+from datasets import load_dataset
+
+pages =… See the full description on the dataset page: https://huggingface.co/datasets/V4ldeLund/Faroese-Historical-Print-OCR. |
+| [htoomyattun/burvision-burmese-ocr-lines-2m](https://huggingface.co/datasets/htoomyattun/burvision-burmese-ocr-lines-2m) | 2026-12-17 | text-recognition | candidate | 
+	
+		
+	
+	
+		BurVision Synthetic Burmese + English OCR Lines (2M)
+	
+
+A Burmese (Myanmar Unicode) + English text-line dataset with synthetic line images designed to look like real scanned and phone-photographed Burmese book pages and filled-in forms. The text comes from human-written Burmese Wikipedia (CC-BY-SA 4.0), Burmese Wikisource (Public Domain), and original non-sensitive synthetic text across general domains.
+
+Format: 8-bit grayscale line images (48 px height, width ≤ 960 px), NFC… See the full description on the dataset page: https://huggingface.co/datasets/htoomyattun/burvision-burmese-ocr-lines-2m. |
+| [docling-project/doclang-synth-ocr](https://huggingface.co/datasets/docling-project/doclang-synth-ocr) | 2026-12-17 | text-recognition | candidate | 
+	
+		
+	
+	
+		SYNTH-OCR (DocLang)
+	
+
+This conversion of PleIAs/SYNTH-OCR
+contains 104,973 pages in the original train split.
+Each row contains a DocLang 0.12 document in dclg, its original page
+image as a Hugging Face Image in image, and the source metadata and
+annotation columns, including page_id. Locations are normalized to a
+512 × 512 grid using the source image dimensions. Text regions store geometry
+at block level, with a quad fitted to their source lines when possible. Matched
+headings… See the full description on the dataset page: https://huggingface.co/datasets/docling-project/doclang-synth-ocr. |
 | [P-mod-open v0](https://huggingface.co/datasets/HeOCR/p-mod-open-v0) | 2026-11-24 | text-recognition | candidate | Benchmark for modern unpointed Hebrew OCR with 31 pages and 65 images. [Zenodo DOI](https://doi.org/10.5281/zenodo.24505278) · [Leaderboard](https://huggingface.co/spaces/HeOCR/hebrew-ocr-leaderboard) · [heocr-bench](https://github.com/HeOCR/heocr-bench). |
 | [vinhpx/mixed-ocr](https://huggingface.co/datasets/vinhpx/mixed-ocr) | 2026-11-23 | text-recognition | candidate | — |
 | [siba4442/odia-ocr-benchmark-50](https://huggingface.co/datasets/siba4442/odia-ocr-benchmark-50) | 2026-11-23 | text-recognition | candidate | 
