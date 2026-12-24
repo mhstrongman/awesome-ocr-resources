@@ -9,9 +9,17 @@ Marina Gómez Rey, Patricia Callejo, Mario Muñoz-Organero, Carlos Alario-Hoyos
 Mayimunah Nagayi, Alice Scaria Khan, Tamryn Frank, Rina Swart, Clement Nyirenda
 \[text-recognition\]
 
+**A crash dataset of vehicles using L2+ driver assistance: time series and scene semantics**
+Yijun Zhang, Hui Zhang, James Haworth, Zhenfeng Ma, Zhen Gu, Yitai Cheng, Kai Tian
+\[text-recognition\]
+
 **A machine-readable catalogue of the Tsiolkovsky papers (fond 555, Archive of the Russian Academy of Sciences), and a way to measure how well its handwriting can be read**
 Vladimir Beskorovainyi
 \[handwriting-recognition\]
+
+**A Parsing Benchmark's Scorer Is a Measuring Instrument: OmniParseBench**
+Hunter Heidenreich, Vikas Paruchuri, Paul Scemama
+\[other\]
 
 **A Table Is Worth 64 Tokens: Pixel-level Compression for Multi-Table Document Question Answering**
 Iñigo Alonso, Mirella Lapata
@@ -20,6 +28,10 @@ Iñigo Alonso, Mirella Lapata
 **A Task-Centric Survey of Long-Document Visual Question Answering: Taxonomy, Evolution, and Future Directions**
 Yufei Tong, Guanjie Cheng, Tianle Wu, Leilei Zhang, Hang Zheng, Peihan Wu, Jianwei Yin, Shuiguang Deng
 \[document-vqa\]\[document-parsing\]
+
+**Advances in Visual Document Retrieval: Architectures, Benchmarks, and Challenges**
+Pranshu Chaurasia, Bhupati Bhupen Singh Mohanta, Rohan Antony Viji, Nilanjan Adhikari, Praveen Kumar Gupta, Prashant Kumar Gupta
+\[document-layout-analysis\]\[document-parsing\]\[text-recognition\]
 
 **AISA: AI Safety Assistant Framework for Continuous Improvement of Highway Construction**
 Mason Smetana, Trevor Neece, Lev Khazanovich
@@ -61,6 +73,10 @@ Sadab Shiper, Tawsif Tashwar Dipto, Mir Md Inzamam, Eshat Tanzeem
 Ruoran Xu, Yilun Zhao, Ziyu Chen, Xiaoqiang kang, Arman Cohan
 \[document-vqa\]
 
+**BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs**
+Mengyu Wu, Cheng Cui, Ting Sun, Suyin Liang, Yi Liu
+\[formula-recognition\]\[document-parsing\]\[text-recognition\]
+
 **Building and Auditing Chemical Datasets with LLMs: A General LLM-as-a-Judge Framework Applied to Homogeneous Catalytic PET Depolymerisation**
 Muhammad bin Javaid, Karim K. Ben Hicham, Enkhnyam Battulga, Alexander Mitsos, Martin Grohe
 \[document-parsing\]
@@ -89,6 +105,10 @@ Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
 
+**DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling**
+Wentao Yang, Yongxin Shi, Rui Tang, Peirong Zhang, Shihang Wu, Huiguo He, Zheng Huang, Dezhi Peng, Minghui Liao, Lianwen Jin
+\[document-parsing\]\[text-recognition\]
+
 **Dataset Distillation for Handwritten Text Recognition: An Empirical Study**
 Félix Fuentes-Hurtado, Aric Ayllón, Juan C. Alfaro
 \[handwriting-recognition\]\[text-recognition\]
@@ -96,6 +116,10 @@ Félix Fuentes-Hurtado, Aric Ayllón, Juan C. Alfaro
 **Design Considerations in Low-Resource Archival OCR: A Case Study in Lakota**
 Téa Wright, Laura X. Ma, Claudia Iron Hawk, Hannah J. Haynie, Alexis Palmer, Alane Suhr, Abteen Ebrahimi, Katharina von der Wense
 \[text-recognition\]
+
+**DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering**
+Wenxuan Zhao, Xin Wei, Zhiyu Lin, Rongkang Wang, Hongbo Sun, Han Fang, Jinglin Xu, Ye Yuan, Zhongjiang He, Hao Sun
+\[document-vqa\]\[formula-recognition\]\[text-recognition\]
 
 **Digital sovereignty in professional translation workflows: a case study of migrating from Windows to Linux**
 Michael Farrell
@@ -229,6 +253,10 @@ Qingtao Xia, Siyao Cheng, Jiahua Bao, Jiaxing Du, Jie Liu
 Uddipan Basu Bir, Vincent Christlein, Andreas Maier, Mathias Zinnen
 \[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
 
+**From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval**
+Ao Zhou, Zechen Sun, Zhiwei Jiang, Zifeng Cheng, Haoru Chen, Qing Gu
+\[document-vqa\]
+
 **FrontierReplay: Split-Free Exact Prefix Caching for Hybrid Language Models**
 Zekun Wang, Yizhuo Wang
 \[document-vqa\]
@@ -260,6 +288,10 @@ Brian Tang, Kang G. Shin
 **Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory**
 Qian Chen, Xianyin Zhang, Lifan Guo, Chi Zhang
 \[document-parsing\]\[text-recognition\]
+
+**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**
+Ahmed Sheikh, Hima Umayya, Ahmed El-Naggar, Zain Ul Abideen Tariq, Farhan Chak, Mowafahouseh
+\[document-parsing\]
 
 **Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**
 Wenxin Zhao, Jiachuan Wang, Xinyi Zhu, Jiake Ge, Haoyang Li, Yongqi Zhang, Shuangyin Li, Lei Chen
@@ -296,6 +328,10 @@ Tasmiad Hasan, Arafat Zaman Ratul, Sarker Sadman Saalim, S. M. Shah Nawaz Hossai
 **KoViDoRe: Korean Visual Document Retrieval**
 Yongbin Choi, Yongwoo Song, Mujeen Sung
 \[document-parsing\]
+
+**KU$^{2}$OCR: Efficient OCR for Japanese Historical Books**
+Rui-Yang Ju, Hirotaka Kameko, Kazuma Hashimoto, Kohei Yamashita, Shinsuke Mori
+\[text-recognition\]
 
 **KV-Repurpose: A Testbed for Evaluating Non-Prefix KV-Cache Reuse**
 Taiga Ikeda, Daisuke Miyashita, Jun Deguchi
@@ -393,6 +429,10 @@ Hao Yu, Jiabo Zhan, Kang Liu, Linnan Zhao, Dongxu Yue, Rui Chen, Jinglin Wang, C
 Pierre-Loïc Doulcet, Boyang Zhang, Sebastián G. Acosta, Sacha Bron, Daniel B. Ospina, Antonio Jimeno Yepes, Nutchapol Dendumrongsup, Simon Suo
 \[document-parsing\]
 
+**Perceiving Before Cognizing: Agentic Visual Enhancement for Robust Document Parsing**
+Boming Chen, Yuanqi Shao, Zining Wang, Da Zhang, Zhentao Guo, Haijie Yuan, Yiming Zhang, Xiao-Hui Li, Fei Yin, Jianqiang Liu, Kai Zhou, Xiaoming Wei, Cheng-Lin Liu
+\[document-parsing\]
+
 **PhysTrackX: Open-Source Software for Kinematics Tracking for the Physics Laboratory**
 Isam Abdullah Balghari, Muhammad Sabieh Anwar
 \[text-recognition\]
@@ -445,6 +485,14 @@ Zafer Sahinoglu, Abdulazeez Mohammed, Buse Yaren Kazangirler, Cahit Berkay Kazan
 Xiubo Liang, Jinxing Han, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang
 \[handwriting-recognition\]\[text-recognition\]
 
+**SSP: Self-Speculative Prefill**
+Jing Zhang, Zuqi Zhang, Yifeng Yuan, Wei-Han Yu, Ka-Fai Un, Jiawei Xu
+\[document-vqa\]
+
+**StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains**
+Ziming Mao, Zhongjie Chen, Jiaxiang Yu, William X. Zheng, Yifan Qiao, Yang Zhou, Scott Shenker, Ion Stoica
+\[document-vqa\]
+
 **State-Conditioned Visual Evidence Retrieval for Fine-Grained Perception in Document Vision-Language Models**
 Mingxu Chai, Chenyu Liu, Ziyu Shen, Jiazheng Zhang, Kaidi Zhang, Ruoyu Chen, Jun Long, Jihua Kang, Tao Gui, Qi Zhang
 \[formula-recognition\]\[document-parsing\]
@@ -464,6 +512,10 @@ Nuzhat Khan, Ab Al-Hadi Ab Rahman, Shahriyar Masud Rizvi, Ibrahim Yousef Alshare
 **Tables Decoded: DELTA for Structure, TARQA for Understanding**
 Jahanvi Rajput, Dhruv Kudale, Saikiran Kasturi, Utkarsh Verma, Ganesh Ramakrishnan
 \[document-vqa\]\[table-recognition\]\[text-recognition\]
+
+**The Augsburger Zechzettel Dataset: Evaluating Handwritten Text Recognition Beyond Error Rates**
+Fabio Mariani, Helmut Graser, B. Ann Tlusty, Annemarie Friedrich
+\[handwriting-recognition\]\[text-recognition\]
 
 **Token-Budgeted Escalation for Financial Document QA: Cost Is Predictable, Benefit Is the Bottleneck**
 Junru Zhu, Yixin Yang, Xiaoqing Ding, Ruoyu Qi
