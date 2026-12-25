@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:tirjac/comparing-ocranon
+kind: dataset
+name: tirjac/comparing-ocranon
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: "\n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tcomparing-ocranon\n\t\n\nPublic, reproducible OCR benchmark\
+  \ results comparing surya-2.5, chandra-ocr-2, and ocranon-v3 across 120 pages spanning 10 public Indian-language\
+  \ datasets (9 scripts).\nThis repository contains test methodology, hardware/runtime specifications,\
+  \ per-item outputs, and evaluation metrics only. No model weights and no raw third-party source images\
+  \ are included.\n\n\n\t\n\t\t\n\t\n\t\n\t\tHardware & Runtime Environment\n\t\n\n\n\t\n\t\t\nComponent\n\
+  Specification\n\n\n\t\t\nGPU\nNVIDIA RTX PRO… See the full description on the dataset page: https://huggingface.co/datasets/tirjac/comparing-ocranon."
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/tirjac/comparing-ocranon
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/tirjac/comparing-ocranon
+  discovered_via: huggingface
+  discovered_at: '2026-12-25'
+  source_id: tirjac/comparing-ocranon
+  source_metadata:
+    repository_id: tirjac/comparing-ocranon
+    downloads: 42
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: tirjac
+repository_id: tirjac/comparing-ocranon
+usage: []
+annotations: []
+access: unknown
