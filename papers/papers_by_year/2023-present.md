@@ -13,6 +13,10 @@ Mayimunah Nagayi, Alice Scaria Khan, Tamryn Frank, Rina Swart, Clement Nyirenda
 Vladimir Beskorovainyi
 \[handwriting-recognition\]
 
+**A Parsing Benchmark's Scorer Is a Measuring Instrument: OmniParseBench**
+Hunter Heidenreich, Vikas Paruchuri, Paul Scemama
+\[other\]
+
 **A Table Is Worth 64 Tokens: Pixel-level Compression for Multi-Table Document Question Answering**
 Iñigo Alonso, Mirella Lapata
 \[document-vqa\]
@@ -60,6 +64,10 @@ Sadab Shiper, Tawsif Tashwar Dipto, Mir Md Inzamam, Eshat Tanzeem
 **Better Answers, Weaker Evidence Control: Evidence Bypass in On-Policy Distillation**
 Ruoran Xu, Yilun Zhao, Ziyu Chen, Xiaoqiang kang, Arman Cohan
 \[document-vqa\]
+
+**BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs**
+Mengyu Wu, Cheng Cui, Ting Sun, Suyin Liang, Yi Liu
+\[formula-recognition\]\[document-parsing\]\[text-recognition\]
 
 **Building and Auditing Chemical Datasets with LLMs: A General LLM-as-a-Judge Framework Applied to Homogeneous Catalytic PET Depolymerisation**
 Muhammad bin Javaid, Karim K. Ben Hicham, Enkhnyam Battulga, Alexander Mitsos, Martin Grohe
@@ -229,6 +237,10 @@ Qingtao Xia, Siyao Cheng, Jiahua Bao, Jiaxing Du, Jie Liu
 Uddipan Basu Bir, Vincent Christlein, Andreas Maier, Mathias Zinnen
 \[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
 
+**From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval**
+Ao Zhou, Zechen Sun, Zhiwei Jiang, Zifeng Cheng, Haoru Chen, Qing Gu
+\[document-vqa\]
+
 **FrontierReplay: Split-Free Exact Prefix Caching for Hybrid Language Models**
 Zekun Wang, Yizhuo Wang
 \[document-vqa\]
@@ -260,6 +272,10 @@ Brian Tang, Kang G. Shin
 **Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory**
 Qian Chen, Xianyin Zhang, Lifan Guo, Chi Zhang
 \[document-parsing\]\[text-recognition\]
+
+**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**
+Ahmed Sheikh, Hima Umayya, Ahmed El-Naggar, Zain Ul Abideen Tariq, Farhan Chak, Mowafahouseh
+\[document-parsing\]
 
 **Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**
 Wenxin Zhao, Jiachuan Wang, Xinyi Zhu, Jiake Ge, Haoyang Li, Yongqi Zhang, Shuangyin Li, Lei Chen
@@ -296,6 +312,10 @@ Tasmiad Hasan, Arafat Zaman Ratul, Sarker Sadman Saalim, S. M. Shah Nawaz Hossai
 **KoViDoRe: Korean Visual Document Retrieval**
 Yongbin Choi, Yongwoo Song, Mujeen Sung
 \[document-parsing\]
+
+**KU$^{2}$OCR: Efficient OCR for Japanese Historical Books**
+Rui-Yang Ju, Hirotaka Kameko, Kazuma Hashimoto, Kohei Yamashita, Shinsuke Mori
+\[text-recognition\]
 
 **KV-Repurpose: A Testbed for Evaluating Non-Prefix KV-Cache Reuse**
 Taiga Ikeda, Daisuke Miyashita, Jun Deguchi
@@ -393,6 +413,10 @@ Hao Yu, Jiabo Zhan, Kang Liu, Linnan Zhao, Dongxu Yue, Rui Chen, Jinglin Wang, C
 Pierre-Loïc Doulcet, Boyang Zhang, Sebastián G. Acosta, Sacha Bron, Daniel B. Ospina, Antonio Jimeno Yepes, Nutchapol Dendumrongsup, Simon Suo
 \[document-parsing\]
 
+**Perceiving Before Cognizing: Agentic Visual Enhancement for Robust Document Parsing**
+Boming Chen, Yuanqi Shao, Zining Wang, Da Zhang, Zhentao Guo, Haijie Yuan, Yiming Zhang, Xiao-Hui Li, Fei Yin, Jianqiang Liu, Kai Zhou, Xiaoming Wei, Cheng-Lin Liu
+\[document-parsing\]
+
 **PhysTrackX: Open-Source Software for Kinematics Tracking for the Physics Laboratory**
 Isam Abdullah Balghari, Muhammad Sabieh Anwar
 \[text-recognition\]
@@ -445,6 +469,14 @@ Zafer Sahinoglu, Abdulazeez Mohammed, Buse Yaren Kazangirler, Cahit Berkay Kazan
 Xiubo Liang, Jinxing Han, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang
 \[handwriting-recognition\]\[text-recognition\]
 
+**SSP: Self-Speculative Prefill**
+Jing Zhang, Zuqi Zhang, Yifeng Yuan, Wei-Han Yu, Ka-Fai Un, Jiawei Xu
+\[document-vqa\]
+
+**StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains**
+Ziming Mao, Zhongjie Chen, Jiaxiang Yu, William X. Zheng, Yifan Qiao, Yang Zhou, Scott Shenker, Ion Stoica
+\[document-vqa\]
+
 **State-Conditioned Visual Evidence Retrieval for Fine-Grained Perception in Document Vision-Language Models**
 Mingxu Chai, Chenyu Liu, Ziyu Shen, Jiazheng Zhang, Kaidi Zhang, Ruoyu Chen, Jun Long, Jihua Kang, Tao Gui, Qi Zhang
 \[formula-recognition\]\[document-parsing\]
@@ -464,6 +496,10 @@ Nuzhat Khan, Ab Al-Hadi Ab Rahman, Shahriyar Masud Rizvi, Ibrahim Yousef Alshare
 **Tables Decoded: DELTA for Structure, TARQA for Understanding**
 Jahanvi Rajput, Dhruv Kudale, Saikiran Kasturi, Utkarsh Verma, Ganesh Ramakrishnan
 \[document-vqa\]\[table-recognition\]\[text-recognition\]
+
+**The Augsburger Zechzettel Dataset: Evaluating Handwritten Text Recognition Beyond Error Rates**
+Fabio Mariani, Helmut Graser, B. Ann Tlusty, Annemarie Friedrich
+\[handwriting-recognition\]\[text-recognition\]
 
 **Token-Budgeted Escalation for Financial Document QA: Cost Is Predictable, Benefit Is the Bottleneck**
 Junru Zhu, Yixin Yang, Xiaoqing Ding, Ruoyu Qi
