@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:KILORAY/kiloray
+kind: code
+name: KILORAY/kiloray
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-27'
+last_verified_at: '2026-12-27'
+summary: Self-hosted Android & iOS cloud phone platform on Linux with Rust data-plane, multi-host screen
+  mirroring, touch sync, zero-OCR UI tree, and visual workflows. 自托管 Android/iOS 云手机平台，Rust 低内存数据面，支持多主机管理、实时投屏、同步触控、零
+  OCR 控件树与自动化工作流。
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/KILORAY/kiloray
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/KILORAY/kiloray
+  discovered_via: github
+  discovered_at: '2026-12-27'
+  source_id: R_kgDOWbiMAQ
+  source_metadata:
+    repository: KILORAY/kiloray
+    stars: 49
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: KILORAY/kiloray
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active
