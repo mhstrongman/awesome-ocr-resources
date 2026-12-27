@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:Dionyz0z/TagAll
+kind: code
+name: Dionyz0z/TagAll
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-27'
+last_verified_at: '2026-12-27'
+summary: Local AI image tagger, hybrid search engine (tags, OCR & semantic meaning), and smart Booru-style
+  renamer built with native Rust + Tauri v2 and ONNX Runtime (DirectML GPU).
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Dionyz0z/TagAll
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Dionyz0z/TagAll
+  discovered_via: github
+  discovered_at: '2026-12-27'
+  source_id: R_kgDOWcXdSQ
+  source_metadata:
+    repository: Dionyz0z/TagAll
+    stars: 10
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Dionyz0z/TagAll
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

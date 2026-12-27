@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:Evelynn226/GlassReader
+kind: code
+name: Evelynn226/GlassReader
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-27'
+last_verified_at: '2026-12-27'
+summary: GlassReader 是一款基于 Rust 和 rf-glass 玻璃渲染引擎打造的现代化 Windows 阅读器，支持 PDF、EPUB 和 Markdown，集高清渲染、OCR 文字识别、阅读批注、双页阅读与实时编辑预览于一体，提供轻盈、流畅且沉浸式的阅读体验。
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Evelynn226/GlassReader
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Evelynn226/GlassReader
+  discovered_via: github
+  discovered_at: '2026-12-27'
+  source_id: R_kgDOWcDsEw
+  source_metadata:
+    repository: Evelynn226/GlassReader
+    stars: 26
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Evelynn226/GlassReader
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active
