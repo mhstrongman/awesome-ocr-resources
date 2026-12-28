@@ -13,6 +13,10 @@ Mayimunah Nagayi, Alice Scaria Khan, Tamryn Frank, Rina Swart, Clement Nyirenda
 Vladimir Beskorovainyi
 \[handwriting-recognition\]
 
+**A Parsing Benchmark's Scorer Is a Measuring Instrument: OmniParseBench**
+Hunter Heidenreich, Vikas Paruchuri, Paul Scemama
+\[other\]
+
 **A Table Is Worth 64 Tokens: Pixel-level Compression for Multi-Table Document Question Answering**
 Iñigo Alonso, Mirella Lapata
 \[document-vqa\]
@@ -229,6 +233,10 @@ Qingtao Xia, Siyao Cheng, Jiahua Bao, Jiaxing Du, Jie Liu
 Uddipan Basu Bir, Vincent Christlein, Andreas Maier, Mathias Zinnen
 \[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
 
+**From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval**
+Ao Zhou, Zechen Sun, Zhiwei Jiang, Zifeng Cheng, Haoru Chen, Qing Gu
+\[document-vqa\]
+
 **FrontierReplay: Split-Free Exact Prefix Caching for Hybrid Language Models**
 Zekun Wang, Yizhuo Wang
 \[document-vqa\]
@@ -260,6 +268,10 @@ Brian Tang, Kang G. Shin
 **Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory**
 Qian Chen, Xianyin Zhang, Lifan Guo, Chi Zhang
 \[document-parsing\]\[text-recognition\]
+
+**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**
+Ahmed Sheikh, Hima Umayya, Ahmed El-Naggar, Zain Ul Abideen Tariq, Farhan Chak, Mowafahouseh
+\[document-parsing\]
 
 **Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**
 Wenxin Zhao, Jiachuan Wang, Xinyi Zhu, Jiake Ge, Haoyang Li, Yongqi Zhang, Shuangyin Li, Lei Chen
@@ -296,6 +308,10 @@ Tasmiad Hasan, Arafat Zaman Ratul, Sarker Sadman Saalim, S. M. Shah Nawaz Hossai
 **KoViDoRe: Korean Visual Document Retrieval**
 Yongbin Choi, Yongwoo Song, Mujeen Sung
 \[document-parsing\]
+
+**KU$^{2}$OCR: Efficient OCR for Japanese Historical Books**
+Rui-Yang Ju, Hirotaka Kameko, Kazuma Hashimoto, Kohei Yamashita, Shinsuke Mori
+\[text-recognition\]
 
 **KV-Repurpose: A Testbed for Evaluating Non-Prefix KV-Cache Reuse**
 Taiga Ikeda, Daisuke Miyashita, Jun Deguchi
@@ -464,6 +480,10 @@ Nuzhat Khan, Ab Al-Hadi Ab Rahman, Shahriyar Masud Rizvi, Ibrahim Yousef Alshare
 **Tables Decoded: DELTA for Structure, TARQA for Understanding**
 Jahanvi Rajput, Dhruv Kudale, Saikiran Kasturi, Utkarsh Verma, Ganesh Ramakrishnan
 \[document-vqa\]\[table-recognition\]\[text-recognition\]
+
+**The Augsburger Zechzettel Dataset: Evaluating Handwritten Text Recognition Beyond Error Rates**
+Fabio Mariani, Helmut Graser, B. Ann Tlusty, Annemarie Friedrich
+\[handwriting-recognition\]\[text-recognition\]
 
 **Token-Budgeted Escalation for Financial Document QA: Cost Is Predictable, Benefit Is the Bottleneck**
 Junru Zhu, Yixin Yang, Xiaoqing Ding, Ruoyu Qi
