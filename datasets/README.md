@@ -4,6 +4,693 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [todo1999/drawing-ocr-synth-z2c-v39s-1500](https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500) | 2026-12-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		drawing-ocr-synth-z2c-v39s-1500 — 合成の機械図面 1,500 枚（複雑な形・大きな用紙・斜めの字、部品は Zero-To-CAD だけ）
+	
+
+機械図面の項目（寸法・公差・幾何公差・粗さ・面取り・データム・注記・表など）の検出と読みを学ぶための、合成の図面です。実在の図面は一切含みません。
+
+生成器 v39（部品を 2〜5 個つないで穴の並び・ポケット・長穴・切り欠き・段を足した複雑な形）に、斜め（±10〜80°）の項目を 1 枚に 3〜8 個足したもの
+compose 1,000 枚（seed 26200、普通の用紙、1 枚 約 61 項目）＋ big 500 枚（seed 26300、大きな用紙に断面・詳細図・書き込みをぎっしり、1 枚 約 190 項目）
+項目 156,935 個、うち斜め 7,714 個
+部品: Zero-To-CAD-100k の train から 3,000 個（Apache-2.0）。フォントは OFL・DejaVu
+
+
+	
+		
+	
+	
+		中身
+	
+
+images.tar… See the full description on the dataset page: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500. |
+| [foliokestrel/amsterdamse-courant-1684-line-ocr](https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-1684-line-ocr) | 2026-12-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		Read 1,850 newspaper lines from Amsterdam, 1684
+	
+
+Run a line recognizer on the supplied PNG crops and compare its output with the library transcription. The test set covers 16 scanned pages from all four 1684 Amsterdamse courant accessions in the source catalogue. Each row has a stable ID, the original line image, its reference text and two baseline readings.
+Inspect the 2 August dateline. The city name is visible in the crop, and the neural model reads Umsterdaw. In the 8 March… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-1684-line-ocr. |
+| [davidxu123689/synthetic-medical-ocr-samples](https://huggingface.co/datasets/davidxu123689/synthetic-medical-ocr-samples) | 2026-12-29 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Synthetic medical OCR samples: 12 pages with answer keys
+	
+
+12 synthetic medical pages for testing OCR and document extraction: lab reports, checkbox forms, handwritten notes and faxes. Each page comes as a PNG, a PDF with no text layer, and a JSON answer key for every field and table cell.
+Every patient, clinic, date and value is invented, and each page says so in a banner across the top.
+Previews and single-file downloads: https://extract.automedical.net/medical-ocr-dataset/… See the full description on the dataset page: https://huggingface.co/datasets/davidxu123689/synthetic-medical-ocr-samples. |
+| [pedrolenonn/aquarela-pii-ocr-pt-br](https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Aquarela PII + OCR
+	
+
+104.860 pedidos · 91.331 textos distintos · 119.397 anotações · 12 categorias
+O Aquarela reúne exemplos de treino em português brasileiro para localizar dados pessoais e sensíveis. As categorias fixas são nome de pessoa e endereço. Para as outras dez, o pedido descreve o que extrair. O identificador serve para relacionar a resposta à pergunta. O original pode conter datas como contexto. Datas ficam fora dos alvos e das consultas de treino.
+Esta edição… See the full description on the dataset page: https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br. |
+| [OdiaGenAIOCR/odia-ocr-chatml-newspaper](https://huggingface.co/datasets/OdiaGenAIOCR/odia-ocr-chatml-newspaper) | 2026-12-28 | text-recognition | candidate | — |
+| [Meddies/meddies-ocr-preview](https://huggingface.co/datasets/Meddies/meddies-ocr-preview) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		meddies-ocr-preview
+	
+
+Review sample of the synthetic layout OCR data: 1044 pages from 1,000 samples of run preview1k_v2 (seed 202, 10 shards), made with main 7935769 plus
+uncommitted fixes: real code blocks only, captions next to their figure or table, figure borders trimmed. Not the training set. Pages showing an email address or a quoted key in code are left out.
+
+	
+		
+Column
+Content
+
+
+		
+image_boxes
+the page with target boxes and labels drawn on it, for review only
+
+
+image
+the… See the full description on the dataset page: https://huggingface.co/datasets/Meddies/meddies-ocr-preview. |
+| [foliokestrel/utrechtse-courant-ocr](https://huggingface.co/datasets/foliokestrel/utrechtse-courant-ocr) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Utrechtse courant, 1675–1698
+	
+
+Search 7,274 printed lines on 72 pages of Utrechtse courant. Each line pairs the original archive OCR with a fresh machine reading of the same rectangle and links to the original page. Download the offline word search · Browse the issue calendar
+Open the downloaded HTML in a browser. Select 1676-07-31, enter Parijs, and search. Open page 4 and compare the print “maer van Parijs” with the readings. The exported hit includes the accession, page, line… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/utrechtse-courant-ocr. |
+| [foliokestrel/opregte-leydse-courant-ocr](https://huggingface.co/datasets/foliokestrel/opregte-leydse-courant-ocr) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Opregte Leydse courant, 1698
+	
+
+Search 4,483 lines across the 26 pages of the 13 surviving issues listed under this title in the KB open archive. Every row pairs the archive OCR with a fresh machine reading of the same line rectangle. The issues run from 10 January to 11 August, with gaps. Download the offline word search · Issue calendar
+Open the downloaded HTML and enter Amsterdam with All dates selected. Exact whole-word search returns 26 lines in the archive reading, 55 in the… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/opregte-leydse-courant-ocr. |
+| [foliokestrel/haarlem-1679-newspaper-ocr](https://huggingface.co/datasets/foliokestrel/haarlem-1679-newspaper-ocr) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Haarlem newspapers, 1679
+	
+
+Search 4,317 lines from all 13 issues of the Oprechte Haerlemsche courant listed for 1679 in the KB open newspaper archive. The collection covers 26 pages, with seven issues in January, four in February, one in April and one in September. The calendar gives the holding institution and original pages for each issue. Open the calendar
+Search both OCR readings for all 13 issues and the library transcript where available. Each date includes a printed line… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1679-newspaper-ocr. |
+| [foliokestrel/haarlem-1678-newspaper-ocr](https://huggingface.co/datasets/foliokestrel/haarlem-1678-newspaper-ocr) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Haarlem newspapers, 1678
+	
+
+Search 26,850 lines printed on 156 pages of the Oprechte Haerlemsche courant. The KB open archive lists 78 issues for 1678. Each has two pages. It includes 76 issues from January through June and individual issues for 13 September and 8 November. The first 76 issues are held at The National Archives in Kew. The two later issues are held by the Russian State Archive of Ancient Acts in Moscow. Calendar with original pages
+Download the offline word search.… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1678-newspaper-ocr. |
+| [foliokestrel/haarlem-1677-newspaper-ocr](https://huggingface.co/datasets/foliokestrel/haarlem-1677-newspaper-ocr) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Haarlem newspaper OCR, 1677
+	
+
+Search 41,363 lines from all 120 issues of the Oprechte Haerlemsche courant listed for 1677 in the KB open newspaper archive. The 240 pages span 119 dates from 1677-01-02 to 1677-12-30. Each row records the archive OCR and a fresh reading of the same boxed line.
+Download the offline word search. Try Amsterdam with all dates selected and exact-word matching. It occurs on 91 lines in the fresh OCR and 0 lines in the archive OCR. Toggle the fresh reading… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1677-newspaper-ocr. |
+| [emgena/doc_ingest_scanned_ocr_empty_check_teaser](https://huggingface.co/datasets/emgena/doc_ingest_scanned_ocr_empty_check_teaser) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document Ingestion Empty/Scanned-PDF Check Guard MCP (Open-Core Community Teaser)
+	
+
+
+Dual-Licensing Notice: This free Hugging Face teaser (server_free.py, max 5 scans, & 50-sample train.parquet) is licensed under CC-BY-NC-4.0 (non-commercial research & local evaluation only).
+Commercial use, CI/CD SARIF integration (--scan --sarif --fail-on-critical), and the full 500-sample AST-mutated corpus + 30-incident knowledge_base.json require a commercial license (Stripe Checkout or B2B… See the full description on the dataset page: https://huggingface.co/datasets/emgena/doc_ingest_scanned_ocr_empty_check_teaser. |
+| [Serialtechlab/dhivehi-ocr-strokes-synthetic](https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-strokes-synthetic) | 2026-12-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		Slashes, bars, ones and symbols for Dhivehi OCR (generated)
+	
+
+Generated lines for the marks that readers mix up: /, |, 1, I, l, #, codes and references, in Dhivehi and English text.
+40,000 lines to train on, 1,500 kept apart as a test.
+Everything here is generated by program. It holds no customer documents and no scans of real pages.
+
+	
+		
+	
+	
+		Use
+	
+
+from datasets import load_dataset
+ds = load_dataset("Serialtechlab/dhivehi-ocr-strokes-synthetic", split="train", streaming=True)… See the full description on the dataset page: https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-strokes-synthetic. |
+| [Serialtechlab/dhivehi-ocr-printed-lines-synthetic](https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-printed-lines-synthetic) | 2026-12-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		Printed Dhivehi, Arabic and English lines (generated)
+	
+
+Generated lines of printed text in many Thaana, Arabic and Latin fonts, from clean documents to coloured, blurred and recompressed poster-like lines, with their exact text. style is a JSON string with the fonts, size and background of each line.
+294,082 lines to train on.
+Everything here is generated by program. It holds no customer documents and no scans of real pages.
+
+	
+		
+	
+	
+		Use
+	
+
+from datasets import load_dataset
+ds… See the full description on the dataset page: https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-printed-lines-synthetic. |
+| [Serialtechlab/dhivehi-ocr-page-lines-synthetic](https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-page-lines-synthetic) | 2026-12-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		Lines cut from generated Dhivehi pages
+	
+
+Lines cut out of generated pages by a line detector, with their exact text. Unlike lines drawn alone they have what a real cut has: uneven margins, slivers of the lines above and below, table borders and slope. kind is the type of page.
+101,005 lines to train on, 321 kept apart as a test.
+Everything here is generated by program. It holds no customer documents and no scans of real pages.
+
+	
+		
+	
+	
+		Use
+	
+
+from datasets import load_dataset… See the full description on the dataset page: https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-page-lines-synthetic. |
+| [Serialtechlab/dhivehi-ocr-numbers-synthetic](https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-numbers-synthetic) | 2026-12-27 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Handwritten numbers for Dhivehi documents (generated)
+	
+
+Generated lines of handwritten and printed numbers as Maldivian documents write them: amounts, dates, times, phone numbers and columns of figures, alone and beside Dhivehi words.
+60,000 lines to train on, 1,000 kept apart as a test.
+Everything here is generated by program. It holds no customer documents and no scans of real pages.
+
+	
+		
+	
+	
+		Use
+	
+
+from datasets import load_dataset
+ds =… See the full description on the dataset page: https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-numbers-synthetic. |
+| [Serialtechlab/dhivehi-ocr-handwriting-synthetic](https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-handwriting-synthetic) | 2026-12-27 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Dhivehi handwriting lines (generated)
+	
+
+Generated lines of handwritten Dhivehi with their exact text.
+Letters were cut from a small set of real handwritten pages, checked one by one by a recognition model, and joined into new lines, with changes of pen width, slant and shape, on plain and ruled paper. Rare letters are drawn with handwriting-style fonts. No real page or real sentence of a writer is included.
+100,000 lines to train on, 1,000 kept apart as a test.
+Everything here is… See the full description on the dataset page: https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-handwriting-synthetic. |
+| [phonsobon/uui-ocr-captcha](https://huggingface.co/datasets/phonsobon/uui-ocr-captcha) | 2026-12-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		UUI-OCR CAPTCHA
+	
+
+Computer-generated CAPTCHA images with their text, for training OCR models.
+
+id: image number
+image: 160x60 grayscale PNG
+text: the 6 characters in the image (A-Z without I, O, Q; digits without 1)
+
+ |
+| [MangaTranslate/manga-ocr-bench](https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench) | 2026-12-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		Dataset Card for Manga-OCR-Bench (v3.3.0)
+	
+
+
+	
+		
+	
+	
+		Dataset Summary
+	
+
+Manga-OCR-Bench is a compact, copyright-free multilingual single-page evaluation dataset for manga, manhwa, manhua, and comic OCR pipelines, curated by MangaTranslate.com (mangatranslate.com) / Ficory LLC.
+
+Dual License: The 24 benchmark images and manually verified annotations (dataset/) are dedicated to the Public Domain under CC0-1.0; the accompanying evaluator CLI and benchmark scripts are released… See the full description on the dataset page: https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench. |
+| [foliokestrel/haarlem-1676-newspaper-ocr](https://huggingface.co/datasets/foliokestrel/haarlem-1676-newspaper-ocr) | 2026-12-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		Haarlem newspaper OCR, 1676
+	
+
+Compare two machine readings of 35,123 printed lines in the Oprechte Haerlemsche courant. The KB public-domain archive lists 102 issues under this exact title in 1676, dated 2 January through 29 December. The table covers all 204 listed pages. The 1675 companion corpus uses the same columns.
+Search a name across both years, narrow it by month, and check the matching line in the original newspaper. Open the 1675–1676 Haarlem newspaper search.
+The 1674… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1676-newspaper-ocr. |
+| [foliokestrel/haarlem-1674-newspaper-ocr](https://huggingface.co/datasets/foliokestrel/haarlem-1674-newspaper-ocr) | 2026-12-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		Haarlem newspaper OCR, 1674
+	
+
+Search 17,341 lines from all 57 issues of the Oprechte Haerlemsche courant listed for 1674 in the KB open newspaper archive. Each line pairs the original archive OCR with a fresh machine reading of the same region and a link to the original page. These 114 pages span 41 issue dates in nine months. Multiple issue IDs can have the same date.
+Compare Haarlem and Amsterdam on 40 shared dates. Download the HTML and open it locally. Choose an issue date to… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1674-newspaper-ocr. |
+| [foliokestrel/amsterdamse-courant-ocr](https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-ocr) | 2026-12-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		Amsterdamse courant OCR, 1674–1676
+	
+
+Compare archive OCR with a second machine reading on 57,569 printed lines from 179 issues of the Amsterdamse courant. Each line has both readings, an original page link and the archive rectangle when available. Coverage follows the exact title in the KB open newspaper archive.
+
+	
+		
+Paired OCR configuration
+Years
+Issues
+Pages
+Lines
+
+
+		
+year_1674
+1674
+164
+328
+52,745
+
+
+default
+1675–1676
+15
+30
+4,824
+
+
+	
+
+The archive lists issues in every month of… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-ocr. |
+| [NealCaren/tx-ok-newspapers-ocr](https://huggingface.co/datasets/NealCaren/tx-ok-newspapers-ocr) | 2026-12-26 | text-recognition | candidate | — |
+| [ashishshroti14/ocr-visual-double-bind-bench](https://huggingface.co/datasets/ashishshroti14/ocr-visual-double-bind-bench) | 2026-12-26 | text-recognition | candidate | 
+	
+		
+	
+	
+		Intra-Visual OCR Double-Bind Benchmark (ocr-visual-double-bind-bench)
+	
+
+300 programmatic 448×448 visual-geometry scenes (Day-1 120 + Stage-2 180 with exact normalized OCR badge bounding boxes) and complete lossless FP16 telemetry across Qwen2.5-VL-3B-Instruct, Qwen3-VL-4B-Instruct, and SmolVLM2-2.2B-Instruct accompanying ashishshroti14/ocr-visual-double-bind.
+ |
+| [OdiaGenAIOCR/odia-ocr-chatml-wordlevel](https://huggingface.co/datasets/OdiaGenAIOCR/odia-ocr-chatml-wordlevel) | 2026-12-25 | text-recognition | candidate | — |
+| [obuntu-os/obuntu-ui-ocr-v1](https://huggingface.co/datasets/obuntu-os/obuntu-ui-ocr-v1) | 2026-12-25 | text-recognition | candidate | 
+	
+		
+	
+	
+		Obuntu UI OCR v1 (obuntu-os/obuntu-ui-ocr-v1)
+	
+
+8,100 clean, height-32 desktop UI text recognition crops extracted exclusively from throwaway headless Ubuntu GNOME VM screenshots and used alongside synthetic font rendering to train obuntu-os/obuntu-screen-vision-v2 (obuntu-ocr-rec-v2, 3.19 MB 7-bit QDQ INT8 CPU CRNN).
+
+	
+		
+	
+	
+		Schema
+	
+
+
+image (Image): Grayscale PNG crop (height 32 px, variable width) embedded directly in Parquet (1.3 MB total).
+text (string): Ground-truth UI… See the full description on the dataset page: https://huggingface.co/datasets/obuntu-os/obuntu-ui-ocr-v1. |
+| [mshojaei77/Persian-Document-Understanding](https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding) | 2026-12-25 | formula-recognition, document-parsing, text-recognition | candidate | 
+	
+		
+	
+	
+		Persian Document Understanding
+	
+
+Persian Document Understanding V3 is a multimodal dataset for semantic-aware, context-aware, source-grounded document parsing and extraction. Visual understanding, OCR, tables, formulas, financial reasoning, grounded QA, and failure detection support that primary objective. A transcription that loses a header, unit, condition, exception, or page relation is not a successful parse.
+
+	
+		
+	
+	
+		V3 release summary
+	
+
+V3 contains only first-party… See the full description on the dataset page: https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding. |
+| [kdeng03/mol-rep-ocr-v2](https://huggingface.co/datasets/kdeng03/mol-rep-ocr-v2) | 2026-12-25 | text-recognition | candidate | — |
+| [eridgd/honmono-ocr-test](https://huggingface.co/datasets/eridgd/honmono-ocr-test) | 2026-12-25 | text-recognition | candidate | 
+	
+		
+	
+	
+		honmono-ocr test set
+	
+
+Real Japanese text lines, each a cropped line image with its transcription. These are the lines behind the published
+scores of the honmono-ocr v1 recognition models, and they work for testing any Japanese line recognizer.
+Models: small and tiny. The code and a script
+that scores them on these lines are on GitHub. The blog post
+explains how the models were trained and compares them with other Japanese OCR.
+
+	
+		
+config
+lines
+what it is
+
+
+		
+books (default)
+14… See the full description on the dataset page: https://huggingface.co/datasets/eridgd/honmono-ocr-test. |
+| [ybeach/hi-ocr-dataset](https://huggingface.co/datasets/ybeach/hi-ocr-dataset) | 2026-12-24 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		HI-OCR 日本史史料の文字・花押・印章・行画像
+	
+
+手書き日本史史料の文字認識と、花押・印章の識別を研究するための学習用画像集です。
+東京大学史料編纂所のデータベースと公開史料画像をもとに、ybeach が画像を加工し、データセットを作成・公開しました。
+This collection contains 561,745 training crops from Japanese historical manuscripts.
+Select one of the four configurations below. All examples are in the training split.
+The line images are automatically aligned fragments. They do not represent complete page transcriptions.
+The dataset provides no independent test split.
+
+	
+		
+構成
+収録内容
+件数
+tar数
+text… See the full description on the dataset page: https://huggingface.co/datasets/ybeach/hi-ocr-dataset. |
+| [seegee3/unlimited-ocr-olmocr-bench-eval](https://huggingface.co/datasets/seegee3/unlimited-ocr-olmocr-bench-eval) | 2026-12-24 | text-recognition | candidate | — |
+| [Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab](https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Kashmiri (ks-Arab) OCR Stage-2 Dataset
+	
+
+Companion dataset to Sameer0313/uqab-11-clean-ocr-260k-ks-arab, bringing the full Kashmiri OCR suite to 300,000 verified samples (894.1 MB, 21 ZSTD-compressed Parquet shards in Stage-2).
+
+	
+		
+	
+	
+		Configs & Verified Quality Metrics (qc_report_stage2.json)
+	
+
+
+	
+		
+Config
+Total Rows
+Splits (train / val / test)
+Size
+Key Verified Checks
+
+
+		
+pages
+10,000 (82,668 lines)
+9,000 / 500 / 500
+640.3 MB
+880 checked: 0 decode err, 0 low contrast, 0… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab. |
+| [Sameer0313/uqab-11-clean-ocr-260k-ks-arab](https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Clean 260K Kashmiri (ks-Arab) OCR Line Dataset
+	
+
+A strictly quality-controlled, zero-defect line-level OCR dataset for Perso-Arabic Kashmiri (ks-Arab), built specifically to eliminate the defects found in existing open Kashmiri synthetic OCR datasets (empty/corrupt RGBA shadow masks, clipped text/diacritics, tofu boxes, missing ؠ U+0620, Arabic ي/ك contamination, and duplicate splits).
+
+	
+		
+	
+	
+		Verified Quality Metrics (qc_report.json)
+	
+
+
+	
+		
+Metric
+Value
+
+
+		
+Total rows
+260… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab. |
+| [litteraturbanken/fenrir-ocr-data](https://huggingface.co/datasets/litteraturbanken/fenrir-ocr-data) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Fenrir OCR data
+	
+
+Scanned pages of Swedish print from 1611 to 1945 with transcriptions, from Litteraturbanken, Umeå University Library and Språkbanken Text. This is everything Fenrir OCR was trained on. The training guide explains how to repeat the training.
+
+	
+		
+
+Pages
+Works
+Type
+
+
+		
+training
+1,546
+97
+1,449 fraktur, 97 roman
+
+
+validation
+89
+8
+54 fraktur, 35 roman
+
+
+benchmark
+75
+26
+25 fraktur, 50 roman
+
+
+	
+
+No work or named author occurs in more than one part. The validation… See the full description on the dataset page: https://huggingface.co/datasets/litteraturbanken/fenrir-ocr-data. |
+| [GiangLuu/historical-vietnamese-newspaper-ocr](https://huggingface.co/datasets/GiangLuu/historical-vietnamese-newspaper-ocr) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Historical Vietnamese Newspaper OCR
+	
+
+This collection pairs 50 historical Vietnamese newspaper page images with manually corrected Quốc Ngữ transcriptions. It supports page-level OCR evaluation and research on reading order, Vietnamese diacritics and historical spelling. Each row represents one selected page or one side of a scanned spread.
+
+	
+		
+	
+	
+		Sources and selection
+	
+
+The project records identify two source collections. The links point to collection indexes. The issue… See the full description on the dataset page: https://huggingface.co/datasets/GiangLuu/historical-vietnamese-newspaper-ocr. |
+| [Faadred/OCRSA-Models](https://huggingface.co/datasets/Faadred/OCRSA-Models) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCRSA Models Hub (Faadred/OCRSA-Models)
+	
+
+Central GGUF model mirror for OCRSA — local, open-source Arabic, bilingual & multilingual document OCR for laptops, workstations, and AI agents.
+OCRSA automatically checks datasets/Faadred/OCRSA-Models/models/<id>/ first and falls back to each model's upstream Hugging Face repo if a file is not mirrored here yet. Set OCRSA_MODELS_REPO=off to download exclusively from upstream repos.
+
+	
+		
+	
+	
+		Directory Layout
+	
+
+
+	
+		
+Folder
+Model
+Size… See the full description on the dataset page: https://huggingface.co/datasets/Faadred/OCRSA-Models. |
+| [beibeifeng/openchina-archival-tables-ocr](https://huggingface.co/datasets/beibeifeng/openchina-archival-tables-ocr) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		OpenChina-Archival-Tables-OCR · v4
+	
+
+The train split pairs 2,176 page scans from six historical statistical volumes with 2,466 extracted tables, two OCR readings per page and machine-readable arithmetic checks. The extracts cover trade, agriculture, industry, transport, population and a county economy. Each page is a lossless PNG rendered from the source PDF.
+
+	
+		
+Source
+Pages
+Tables
+Grid rows
+Numeric cells
+Checks passed
+Auto logs
+
+
+		
+railway_1926
+47
+49
+1,137
+3,660
+265 / 337… See the full description on the dataset page: https://huggingface.co/datasets/beibeifeng/openchina-archival-tables-ocr. |
+| [tirjac/comparing-ocranon](https://huggingface.co/datasets/tirjac/comparing-ocranon) | 2026-12-23 | handwriting-recognition, text-recognition | candidate | 
+  
+
+
+
+	
+		
+	
+	
+		comparing-ocranon
+	
+
+Public, reproducible OCR benchmark results comparing surya-2.5, chandra-ocr-2, and ocranon-v3 across 120 pages spanning 10 public Indian-language datasets (9 scripts).
+This repository contains test methodology, hardware/runtime specifications, per-item outputs, and evaluation metrics only. No model weights and no raw third-party source images are included.
+
+
+	
+		
+	
+	
+		Hardware & Runtime Environment
+	
+
+
+	
+		
+Component
+Specification
+
+
+		
+GPU
+NVIDIA RTX PRO… See the full description on the dataset page: https://huggingface.co/datasets/tirjac/comparing-ocranon. |
+| [gtm08/khmer-ocr-results](https://huggingface.co/datasets/gtm08/khmer-ocr-results) | 2026-12-23 | text-recognition | candidate | 
+	
+		
+	
+	
+		Khmer OCR leaderboard results
+	
+
+Scores behind the Khmer OCR leaderboard Space: one JSON file per tool in results/. Each file holds the
+settings used (config) and the scores (results). Rows with config.row_kind == "variant" are tuned
+settings or combinations of tools; the leaderboard shows them in an unranked tab.
+
+
+Open the leaderboard · Updated December 25, 2026 · Request a model
+
+	
+		
+	
+	
+		Quick answers
+	
+
+These are measured results on this benchmark: 858 KHOB documents and… See the full description on the dataset page: https://huggingface.co/datasets/gtm08/khmer-ocr-results. |
+| [dronefreak/SmartDoc2015-OCR](https://huggingface.co/datasets/dronefreak/SmartDoc2015-OCR) | 2026-12-23 | text-recognition | candidate | SmartDoc 2015: Mobile OCR
+
+
+
+
+
+
+
+
+
+
+
+
+
+Unofficial mirror of Challenge 2 of the ICDAR 2015 SmartDoc competition: 50 printed pages, each photographed 242 times with phones under varying conditions, with the exact text of every page.
+
+
+	
+		
+	
+	
+		Disclaimer
+	
+
+This repository is not an official release. The dataset was made by Jean-Christophe Burie and nine co-authors for the ICDAR 2015 SmartDoc competition and published on Zenodo under CC BY 4.0. This repository does not claim ownership of it.… See the full description on the dataset page: https://huggingface.co/datasets/dronefreak/SmartDoc2015-OCR. |
+| [beibeifeng/openguji-rare-gazetteers-ocr](https://huggingface.co/datasets/beibeifeng/openguji-rare-gazetteers-ocr) | 2026-12-23 | text-recognition | candidate | 
+	
+		
+	
+	
+		OpenGuji-Rare-Gazetteers-OCR (v3)
+	
+
+OpenGuji-Rare-Gazetteers-OCR (v3) is an open-access, public-domain archival digitization dataset rescuing 9 complete, un-digitized Ming & Qing rare Chinese local gazetteer manuscripts across 6 Chinese provinces (30 complete volumes, 5,176 lossless full-resolution half-page PNG scans, 824,082 Classical Chinese characters, plus 48 Ming woodblock & ink-wash cartographic/architectural map half-pages [24 complete double-page maps] including the… See the full description on the dataset page: https://huggingface.co/datasets/beibeifeng/openguji-rare-gazetteers-ocr. |
 | [P-mod-open v0](https://huggingface.co/datasets/HeOCR/p-mod-open-v0) | 2026-11-24 | text-recognition | candidate | Benchmark for modern unpointed Hebrew OCR with 31 pages and 65 images. [Zenodo DOI](https://doi.org/10.5281/zenodo.24505278) · [Leaderboard](https://huggingface.co/spaces/HeOCR/hebrew-ocr-leaderboard) · [heocr-bench](https://github.com/HeOCR/heocr-bench). |
 | [vinhpx/mixed-ocr](https://huggingface.co/datasets/vinhpx/mixed-ocr) | 2026-11-23 | text-recognition | candidate | — |
 | [siba4442/odia-ocr-benchmark-50](https://huggingface.co/datasets/siba4442/odia-ocr-benchmark-50) | 2026-11-23 | text-recognition | candidate | 

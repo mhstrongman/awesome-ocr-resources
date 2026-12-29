@@ -85,6 +85,10 @@ Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
 Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 \[document-vqa\]
 
+**Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering**
+Yuwei Cheng, Qiyuan Liu
+\[document-vqa\]
+
 **Cross-Domain Few-Shot Writer Adaptation for Real-World Handwritten Mathematical Expression Recognition**
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
@@ -229,6 +233,10 @@ Qingtao Xia, Siyao Cheng, Jiahua Bao, Jiaxing Du, Jie Liu
 Uddipan Basu Bir, Vincent Christlein, Andreas Maier, Mathias Zinnen
 \[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
 
+**From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval**
+Ao Zhou, Zechen Sun, Zhiwei Jiang, Zifeng Cheng, Haoru Chen, Qing Gu
+\[document-vqa\]
+
 **FrontierReplay: Split-Free Exact Prefix Caching for Hybrid Language Models**
 Zekun Wang, Yizhuo Wang
 \[document-vqa\]
@@ -344,6 +352,10 @@ Jingping Zhu, Hongping Wang, Xiaoqi Li
 **Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**
 Chutong Meng, Alec J. Bateman, Antonios Anastasopoulos
 \[text-recognition\]
+
+**MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing**
+Furkan Yilmaz, Habibe Aleyna Tasdemir, Muhammed Faruk Gozay
+\[formula-recognition\]\[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
 
 **MUDDLE: Measuring Understanding of Documents under Distractor and Length Effects**
 Jason Luo, Saibilila Abudukelimu, Judy Song, Andrew Feng, Shivank Garg, Vasu Sharma, Kevin Zhu
@@ -465,12 +477,20 @@ Nuzhat Khan, Ab Al-Hadi Ab Rahman, Shahriyar Masud Rizvi, Ibrahim Yousef Alshare
 Jahanvi Rajput, Dhruv Kudale, Saikiran Kasturi, Utkarsh Verma, Ganesh Ramakrishnan
 \[document-vqa\]\[table-recognition\]\[text-recognition\]
 
+**The Augsburger Zechzettel Dataset: Evaluating Handwritten Text Recognition Beyond Error Rates**
+Fabio Mariani, Helmut Graser, B. Ann Tlusty, Annemarie Friedrich
+\[handwriting-recognition\]\[text-recognition\]
+
 **Token-Budgeted Escalation for Financial Document QA: Cost Is Predictable, Benefit Is the Bottleneck**
 Junru Zhu, Yixin Yang, Xiaoqing Ding, Ruoyu Qi
 \[document-vqa\]\[formula-recognition\]
 
 **TongGuOCR: A Layout-Aware and Token-Augmented OCR MLLM for Chinese Historical Documents**
 Zhongheng Zhou, Yi Sun, Huiguo He, Yuyi Zhang, Peirong Zhang, Yulin Fang, Dezhi Peng, Minghui Liao, Lianwen Jin
+\[text-recognition\]
+
+**Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia**
+Lighton Phiri, Peter Daka, Lloyd Hangoma, Harris Shikapande, David Tembo
 \[text-recognition\]
 
 **UniLipi: A Unified Multi-Script OCR for Historical Indic Manuscripts**
