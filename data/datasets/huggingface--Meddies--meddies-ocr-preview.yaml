@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Meddies/meddies-ocr-preview
+kind: dataset
+name: Meddies/meddies-ocr-preview
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-30'
+last_verified_at: '2026-12-30'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tmeddies-ocr-preview\n\t\n\nReview sample of the synthetic layout OCR\
+  \ data: 1044 pages from 1,000 samples of run preview1k_v2 (seed 202, 10 shards), made with main 7935769\
+  \ plus\nuncommitted fixes: real code blocks only, captions next to their figure or table, figure borders\
+  \ trimmed. Not the training set. Pages showing an email address or a quoted key in code are left out.\n\
+  \n\t\n\t\t\nColumn\nContent\n\n\n\t\t\nimage_boxes\nthe page with target boxes and labels drawn on it,\
+  \ for review only\n\n\nimage\nthe… See the full description on the dataset page: https://huggingface.co/datasets/Meddies/meddies-ocr-preview."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Meddies/meddies-ocr-preview
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Meddies/meddies-ocr-preview
+  discovered_via: huggingface
+  discovered_at: '2026-12-30'
+  source_id: Meddies/meddies-ocr-preview
+  source_metadata:
+    repository_id: Meddies/meddies-ocr-preview
+    downloads: 84
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: Meddies
+repository_id: Meddies/meddies-ocr-preview
+usage: []
+annotations: []
+access: unknown
