@@ -85,6 +85,10 @@ Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
 Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 \[document-vqa\]
 
+**Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering**
+Yuwei Cheng, Qiyuan Liu
+\[document-vqa\]
+
 **Cross-Domain Few-Shot Writer Adaptation for Real-World Handwritten Mathematical Expression Recognition**
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
@@ -208,6 +212,10 @@ Dang Hoai Nam, Nguyen Duy Hieu, Quang Huu Hieu, Vo Nguyen Le Duy
 **Exploring In-Context Learning for Handwritten Text Recognition**
 Eric Ayllon, Abel Gandia, Jorge Calvo-Zaragoza
 \[handwriting-recognition\]\[text-recognition\]
+
+**FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents**
+Guoliang Xu, Pengyue Lu, Zhuoran Zhao, Yunfei Du, Hang Wang, Yadong Li, Wenkang Huang, Xingzhong Xu, Xiao Xu
+\[document-parsing\]
 
 **FinixDoc: Rethinking Financial Document Parsing Beyond Saturated Benchmarks**
 Hang Wang, Jin Zhang, Guoliang Xu, Pengyue Lu, Yao Li, Zijiao Zhang, Tianyu Huang, Weiqi Xiong, Yulong Wang, Chuqiao Lu, Wenkang Huang, Kai Yang, Yadong Li, Hui Li, Xingzhong Xu, Xiao Xu
@@ -345,6 +353,10 @@ Jingping Zhu, Hongping Wang, Xiaoqi Li
 Chutong Meng, Alec J. Bateman, Antonios Anastasopoulos
 \[text-recognition\]
 
+**MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing**
+Furkan Yilmaz, Habibe Aleyna Tasdemir, Muhammed Faruk Gozay
+\[formula-recognition\]\[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
+
 **MUDDLE: Measuring Understanding of Documents under Distractor and Length Effects**
 Jason Luo, Saibilila Abudukelimu, Judy Song, Andrew Feng, Shivank Garg, Vasu Sharma, Kevin Zhu
 \[document-vqa\]
@@ -364,6 +376,10 @@ Peng Cai, Zhaofan Zou, Shifa Liu, Yikun Wang, Jiawei Tang, Kaicheng Yang, Meng T
 **OCR in the Foundation Model Era: From Specialist Models to Unified Models**
 Zhiheng Li, Zongyang Ma, Jiaxian Chen, Cheng Cui, Yi Liu, Ziqi Zhang, Chunfeng Yuan, Bing Li, Xiang Bai, Weiming Hu
 \[text-detection\]\[text-recognition\]
+
+**OCR Without Neural Nets**
+Xingsong Ye, Yanglin Huang, Pinxuan Chen, Yuanjie Chen, Zhixian Li, Jinzheng Li, Zhiheng Li, Chenyu Mu, Linnan Zhao, Haojie Zhang, Chenmin Yu, Weiyao Zhang, Yunyan Xiao, Conghan Yue, Shijie Li
+\[text-recognition\]
 
 **OCR-MetaReasoning Benchmark: Evaluating the Meta-Reasoning Ability of MLLMs in Text-Rich Image Understanding**
 Gengxu Li, Yuan Wu, Yi Chang
