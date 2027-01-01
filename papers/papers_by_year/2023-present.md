@@ -85,6 +85,10 @@ Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
 Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 \[document-vqa\]
 
+**Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering**
+Yuwei Cheng, Qiyuan Liu
+\[document-vqa\]
+
 **Cross-Domain Few-Shot Writer Adaptation for Real-World Handwritten Mathematical Expression Recognition**
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
@@ -208,6 +212,10 @@ Dang Hoai Nam, Nguyen Duy Hieu, Quang Huu Hieu, Vo Nguyen Le Duy
 **Exploring In-Context Learning for Handwritten Text Recognition**
 Eric Ayllon, Abel Gandia, Jorge Calvo-Zaragoza
 \[handwriting-recognition\]\[text-recognition\]
+
+**FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents**
+Guoliang Xu, Pengyue Lu, Zhuoran Zhao, Yunfei Du, Hang Wang, Yadong Li, Wenkang Huang, Xingzhong Xu, Xiao Xu
+\[document-parsing\]
 
 **FinixDoc: Rethinking Financial Document Parsing Beyond Saturated Benchmarks**
 Hang Wang, Jin Zhang, Guoliang Xu, Pengyue Lu, Yao Li, Zijiao Zhang, Tianyu Huang, Weiqi Xiong, Yulong Wang, Chuqiao Lu, Wenkang Huang, Kai Yang, Yadong Li, Hui Li, Xingzhong Xu, Xiao Xu
@@ -365,6 +373,10 @@ Peng Cai, Zhaofan Zou, Shifa Liu, Yikun Wang, Jiawei Tang, Kaicheng Yang, Meng T
 Zhiheng Li, Zongyang Ma, Jiaxian Chen, Cheng Cui, Yi Liu, Ziqi Zhang, Chunfeng Yuan, Bing Li, Xiang Bai, Weiming Hu
 \[text-detection\]\[text-recognition\]
 
+**OCR Without Neural Nets**
+Xingsong Ye, Yanglin Huang, Pinxuan Chen, Yuanjie Chen, Zhixian Li, Jinzheng Li, Zhiheng Li, Chenyu Mu, Linnan Zhao, Haojie Zhang, Chenmin Yu, Weiyao Zhang, Yunyan Xiao, Conghan Yue, Shijie Li
+\[text-recognition\]
+
 **OCR-MetaReasoning Benchmark: Evaluating the Meta-Reasoning Ability of MLLMs in Text-Rich Image Understanding**
 Gengxu Li, Yuan Wu, Yi Chang
 \[text-recognition\]
@@ -372,6 +384,10 @@ Gengxu Li, Yuan Wu, Yi Chang
 **OmniHandwritingOCR: A Diagnostic Benchmark for Evaluating Multimodal LLMs in Handwritten OCR Scenarios**
 Zinuo Guo, Min Zhang, Bo Jiang
 \[formula-recognition\]\[handwriting-recognition\]\[text-recognition\]
+
+**On-the-go Personalization in Low-Vision AR Headsets with AI Agents**
+Hrishikesh Haritas, Meghna Rai
+\[text-recognition\]
 
 **One Patch Is Enough: Reinforcement-Optimized Visual Token Grounding for MLLM-Based Scene Text Spotting**
 Rui Tang, Wentao Yang, Peirong Zhang, Yongxin Shi, Shun Zhang, Huiguo He, Lianwen Jin
@@ -428,6 +444,10 @@ Faxian Wan, Xiaocui Yang, Yifan Cao, Shi Feng, Daling Wang, Yifei Zhang
 **Sketch2Sim: an end-to-end modular framework for hand-drawn circuit analysis**
 Mohammad Kawsar, Al Amin Islam Ridoy, Md Rakib Hossain, Farzana Akter, AKM Bahalul Haque, Rejwan Bin Sulaiman, Mohammed Amin Almaiah
 \[handwriting-recognition\]\[text-recognition\]
+
+**SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding**
+Rayane Bencharef, Mohamed Cheriet
+\[document-parsing\]
 
 **Sorry Robot, Happy Human: Vision-Language Models Read Only One of Two Legible Typographic Layers**
 Mert İncidelen, Yamen Kashkash, Asya Berker, Murat Aydoğan
