@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:sickn33/agentic-awesome-skills:skills-readanydoc-document-parsing-skill-md
+kind: skill
+name: sickn33/agentic-awesome-skills / skills/readanydoc-document-parsing/SKILL.md
+released_at:
+  value: '2027-01-02'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/sickn33/agentic-awesome-skills/blob/e3dec6c6717b981ea54ec075472056d8607c5414/skills/readanydoc-document-parsing/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/sickn33/agentic-awesome-skills/blob/e3dec6c6717b981ea54ec075472056d8607c5414/skills/readanydoc-document-parsing/SKILL.md
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: sickn33/agentic-awesome-skills:skills/readanydoc-document-parsing/SKILL.md
+  source_metadata:
+    repository: sickn33/agentic-awesome-skills
+    manifest_path: skills/readanydoc-document-parsing/SKILL.md
+    ecosystem: agent-skills
+    query: '"document parsing" filename:SKILL.md'
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: sickn33/agentic-awesome-skills
+manifest_path: skills/readanydoc-document-parsing/SKILL.md
+capabilities: {}

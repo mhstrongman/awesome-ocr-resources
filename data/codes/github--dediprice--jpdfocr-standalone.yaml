@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:dediprice/jpdfocr-standalone
+kind: code
+name: dediprice/jpdfocr-standalone
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: For teams digitizing scanned documents, Jpdfocr Standalone is the Windows tool that extracts
+  searchable text from PDFs and images using OCR.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/dediprice/jpdfocr-standalone
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/dediprice/jpdfocr-standalone
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWjEqnw
+  source_metadata:
+    repository: dediprice/jpdfocr-standalone
+    stars: 265
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: dediprice/jpdfocr-standalone
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

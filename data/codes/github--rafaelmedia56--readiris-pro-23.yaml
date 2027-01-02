@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:rafaelmedia56/readiris-pro-23
+kind: code
+name: rafaelmedia56/readiris-pro-23
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: For offices digitizing paper documents, Readiris Pro 23 is the Windows app that converts scans
+  and PDFs into editable, searchable files.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/rafaelmedia56/readiris-pro-23
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/rafaelmedia56/readiris-pro-23
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWjFY0Q
+  source_metadata:
+    repository: rafaelmedia56/readiris-pro-23
+    stars: 270
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: rafaelmedia56/readiris-pro-23
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active
