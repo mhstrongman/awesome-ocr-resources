@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:Joshi5512/wondershare-pdfelement-mac-pro
+kind: code
+name: Joshi5512/wondershare-pdfelement-mac-pro
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: Wondershare PDFelement for Mac is a PDF editor that converts, annotates, and signs documents
+  directly on macOS.
+tasks:
+- other
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Joshi5512/wondershare-pdfelement-mac-pro
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Joshi5512/wondershare-pdfelement-mac-pro
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWjE-YQ
+  source_metadata:
+    repository: Joshi5512/wondershare-pdfelement-mac-pro
+    stars: 269
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Joshi5512/wondershare-pdfelement-mac-pro
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

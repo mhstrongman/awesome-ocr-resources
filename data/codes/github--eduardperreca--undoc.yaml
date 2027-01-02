@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:eduardperreca/undoc
+kind: code
+name: eduardperreca/undoc
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: 'Convert PDF, Word, PowerPoint, Excel, EPUB and HTML to Markdown for LLMs. A pure Elixir port
+  of Microsoft''s MarkItDown: no Python, no NIFs.'
+tasks:
+- other
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/eduardperreca/undoc
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/eduardperreca/undoc
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWjl7uw
+  source_metadata:
+    repository: eduardperreca/undoc
+    stars: 21
+    language: Elixir
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: eduardperreca/undoc
+landmark: false
+programming_languages:
+- Elixir
+maintenance_status: active

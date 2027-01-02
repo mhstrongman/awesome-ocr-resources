@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:Quiet-owl-70/lantern-pro
+kind: code
+name: Quiet-owl-70/lantern-pro
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: Lantern Pro; local-first documentation search tool for the Windows desktop; instant full-text
+  indexing, offline knowledge bases and scoped collection filters. Support and engineering teams.
+tasks:
+- other
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Quiet-owl-70/lantern-pro
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Quiet-owl-70/lantern-pro
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWjFXsA
+  source_metadata:
+    repository: Quiet-owl-70/lantern-pro
+    stars: 253
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Quiet-owl-70/lantern-pro
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

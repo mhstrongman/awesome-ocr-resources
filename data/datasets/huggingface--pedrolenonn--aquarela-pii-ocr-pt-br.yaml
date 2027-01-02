@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:pedrolenonn/aquarela-pii-ocr-pt-br
+kind: dataset
+name: pedrolenonn/aquarela-pii-ocr-pt-br
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tAquarela PII + OCR\n\t\n\n379.962 textos em português, 752.566 marcações\
+  \ e 12 categorias fixas na configuração padrão. O Aquarela serve para treinar e avaliar modelos que\
+  \ localizam dados pessoais em texto, inclusive quando o reconhecimento óptico de caracteres (OCR) une\
+  \ palavras, troca letras ou quebra linhas. Use apenas a coluna text como entrada. A resposta esperada\
+  \ está em entities. Uma lista vazia indica que nenhum item das 12 categorias foi anotado.\n\n\t\n\t\t\
+  \n\t\n\t\n\t\tO que mudou na v12… See the full description on the dataset page: https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: pedrolenonn/aquarela-pii-ocr-pt-br
+  source_metadata:
+    repository_id: pedrolenonn/aquarela-pii-ocr-pt-br
+    downloads: 239
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: pedrolenonn
+repository_id: pedrolenonn/aquarela-pii-ocr-pt-br
+usage: []
+annotations: []
+access: unknown

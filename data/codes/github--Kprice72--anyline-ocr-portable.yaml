@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:Kprice72/anyline-ocr-portable
+kind: code
+name: Kprice72/anyline-ocr-portable
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: For developers extracting text from scanned documents, Anyline Ocr Portable is the Windows tool
+  that reads printed and handwritten text from images and PDFs.
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Kprice72/anyline-ocr-portable
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Kprice72/anyline-ocr-portable
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWjFBXw
+  source_metadata:
+    repository: Kprice72/anyline-ocr-portable
+    stars: 262
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Kprice72/anyline-ocr-portable
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

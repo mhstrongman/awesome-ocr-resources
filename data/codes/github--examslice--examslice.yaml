@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:examslice/examslice
+kind: code
+name: examslice/examslice
+released_at:
+  value: '2026-12-30'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: Local-first WebGPU/CPU (WASM) exam splitting & nesting engine in the browser · 零后端浏览器本地试卷切题与多级嵌套引擎（支持双栏/三栏/65-35
+  教辅）
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/examslice/examslice
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/examslice/examslice
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWnnzfA
+  source_metadata:
+    repository: examslice/examslice
+    stars: 228
+    language: TypeScript
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: examslice/examslice
+landmark: false
+programming_languages:
+- TypeScript
+maintenance_status: active

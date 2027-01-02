@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:mahfuz4223/hatlekha
+kind: code
+name: mahfuz4223/hatlekha
+released_at:
+  value: '2026-12-29'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: Offline OCR for handwritten Bangla. 2.1 MB model for Android, Python, JavaScript and Kotlin.
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/mahfuz4223/hatlekha
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/mahfuz4223/hatlekha
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWmnBuQ
+  source_metadata:
+    repository: mahfuz4223/hatlekha
+    stars: 46
+    language: Kotlin
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: mahfuz4223/hatlekha
+landmark: false
+programming_languages:
+- Kotlin
+maintenance_status: active

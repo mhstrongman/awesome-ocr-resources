@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:jagdishye10/topocr-pro-4
+kind: code
+name: jagdishye10/topocr-pro-4
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: Topocr Pro 4 is Windows OCR software that converts scanned documents and images into editable,
+  searchable text files.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/jagdishye10/topocr-pro-4
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/jagdishye10/topocr-pro-4
+  discovered_via: github
+  discovered_at: '2027-01-02'
+  source_id: R_kgDOWjE7aQ
+  source_metadata:
+    repository: jagdishye10/topocr-pro-4
+    stars: 265
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: jagdishye10/topocr-pro-4
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active
